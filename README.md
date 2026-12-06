@@ -5,6 +5,7 @@ Static redesign of mgexpert.ma (French).
 - `index.html` – Accueil
 - `a-propos.html` – À propos
 - `services.html` – Services
+- `nouvelles.html` – Nouvelles (articles still link to the old site)
 - `css/style.css` – shared styles
 - `images/` – photos
 

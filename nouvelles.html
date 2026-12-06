@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nouvelles – MG Expert Service | Conseils sur le personnel de maison au Maroc</title>
+<meta name="description" content="Conseils et articles de MG Expert Service : femme de ménage, cuisinier à domicile, nounou. Tout savoir sur le personnel de maison au Maroc.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  /* Journal masthead */
+  .mast{padding:70px 0 40px;text-align:center;border-bottom:1px solid var(--line);background:#fff}
+  .mast .kicker{display:flex;justify-content:center;align-items:center;gap:14px;color:var(--muted);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin-bottom:14px}
+  .mast .kicker::before,.mast .kicker::after{content:"";width:40px;height:1px;background:var(--line)}
+  .mast h1{font-size:clamp(3rem,8vw,6.2rem);font-weight:500;letter-spacing:-.04em;line-height:1}
+  .mast h1 em{color:var(--pink);font-style:italic}
+  .mast p{color:var(--ink-2);font-size:1.08rem;max-width:560px;margin:18px auto 30px}
+  .tabs{display:inline-flex;gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px;flex-wrap:wrap;justify-content:center}
+  .tab{border:0;background:transparent;font:inherit;font-size:.9rem;font-weight:500;color:var(--ink-2);padding:9px 18px;border-radius:999px;cursor:pointer;transition:all .2s}
+  .tab:hover{color:var(--ink)}
+  .tab.on{background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(30,35,64,.1)}
+  .tab i{font-style:normal;color:var(--pink);margin-left:5px;font-size:.8rem}
+
+  /* Posts */
+  .posts-sec{padding:60px 0 90px}
+  .posts{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .post{display:flex;flex-direction:column;background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+  .post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .post.hide{display:none}
+  .p-img{aspect-ratio:16/10;overflow:hidden;background:var(--pink-50)}
+  .p-img img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+  .post:hover .p-img img{transform:scale(1.05)}
+  .p-body{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+  .p-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.82rem;color:var(--muted);margin-bottom:12px}
+  .p-cat{background:var(--pink-50);color:var(--pink-600);font-weight:600;padding:4px 11px;border-radius:999px}
+  .p-min{display:inline-flex;align-items:center;gap:5px}
+  .p-min svg{width:14px;height:14px}
+  .post h2{font-family:Fraunces,serif;font-size:1.35rem;font-weight:600;line-height:1.25;margin-bottom:10px}
+  .post p{color:var(--ink-2);font-size:.94rem;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .p-read{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--ink);margin-top:18px;font-size:.92rem}
+  .p-read svg{width:16px;height:16px;transition:transform .2s;color:var(--pink)}
+  .post:hover .p-read svg{transform:translateX(4px)}
+
+  /* Featured (latest) */
+  .post.feat{grid-column:1/-1;display:grid;grid-template-columns:1.25fr 1fr;border-radius:28px}
+  .post.feat .p-img{aspect-ratio:auto;min-height:420px}
+  .post.feat .p-body{padding:48px 46px;justify-content:center}
+  .post.feat h2{font-size:clamp(1.7rem,2.8vw,2.4rem);margin-bottom:16px}
+  .post.feat p{-webkit-line-clamp:5;font-size:1.04rem;flex:none}
+  .post.feat .p-meta::before{content:"À la une";background:var(--ink);color:#fff;font-weight:600;padding:4px 11px;border-radius:999px}
+
+  .empty{display:none;text-align:center;color:var(--muted);padding:40px 0}
+
+  /* Topics band */
+  .topics{background:var(--pink-50);padding:80px 0}
+  .topics .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:center}
+  .topics h2{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:12px}
+  .topics p{color:var(--ink-2)}
+  .topic-links{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .topic-links a{background:#fff;border-radius:16px;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;font-weight:600;transition:transform .2s,box-shadow .2s}
+  .topic-links a:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+  .topic-links a span{color:var(--pink)}
+
+  @media (max-width:980px){
+    .posts{grid-template-columns:1fr 1fr}
+    .post.feat{grid-template-columns:1fr}
+    .post.feat .p-img{min-height:0;aspect-ratio:16/9}
+    .post.feat .p-body{padding:30px}
+    .topics .wrap{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .posts{grid-template-columns:1fr}
+    .topic-links{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">
+      <a href="tel:+212665378868">+212 665-378868</a>
+      <a href="mailto:contact@mgexpert.ma">contact@mgexpert.ma</a>
+    </div>
+    <div class="tb-right">Lun–Ven 9h–17h · Sam 10h–18h</div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a href="index.html" class="logo"><img src="https://www.mgexpert.ma/wp-content/uploads/2025/01/logo-3.png" alt="MG Expert Service"></a>
+    <nav class="main" id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="services.html">Services</a>
+      <a href="nouvelles.html" class="active">Nouvelles</a>
+      <a href="https://www.mgexpert.ma/coursier-2/">Contact</a>
+    </nav>
+    <div class="hdr-cta">
+      <a href="tel:+212665378868" class="btn btn-ghost">Appeler</a>
+      <a href="index.html#consultation" class="btn btn-primary">Consultation gratuite</a>
+      <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="mast">
+    <div class="wrap">
+      <div class="kicker">Le journal MG Expert</div>
+      <h1>Nouvelles<em>.</em></h1>
+      <p>Conseils et actualités pour bien choisir et bien vivre avec votre personnel de maison au Maroc.</p>
+      <div class="tabs" role="tablist">
+        <button class="tab on" data-f="all">Tous<i>4</i></button>
+        <button class="tab" data-f="menage">Femme de ménage<i>1</i></button>
+        <button class="tab" data-f="cuisinier">Cuisinier<i>1</i></button>
+        <button class="tab" data-f="nounou">Nounou<i>2</i></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="posts-sec">
+    <div class="wrap">
+      <div class="posts">
+        <a class="post feat" href="https://www.mgexpert.ma/2025/06/24/pourquoi-faire-appel-a-une-femme-de-menage-professionnelle-change-votre-quotidien/" data-c="menage">
+          <div class="p-img"><img loading="lazy" src="images/femme-de-menage.jpg" alt=""></div>
+          <div class="p-body">
+            <div class="p-meta"><span class="p-cat">Femme de ménage</span><time datetime="2025-06-24">24 juin 2025</time><span class="p-min"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2 min</span></div>
+            <h2>Pourquoi faire appel à une femme de ménage professionnelle change votre quotidien ?</h2>
+            <p>Dans nos vies modernes souvent rythmées par le travail, les enfants et les obligations sociales, garder une maison propre et bien organisée peut devenir un véritable défi. C'est ici que l'intervention d'une femme de ménage professionnelle devient un atout inestimable.</p>
+            <span class="p-read">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="post" href="https://www.mgexpert.ma/2025/05/17/cuisinier-a-domicile-lart-de-bien-manger-sans-quitter-sa-maison/" data-c="cuisinier">
+          <div class="p-img"><img loading="lazy" src="images/hero-cuisiniere.jpg" alt=""></div>
+          <div class="p-body">
+            <div class="p-meta"><span class="p-cat">Cuisinier</span><time datetime="2025-05-17">17 mai 2025</time><span class="p-min"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2 min</span></div>
+            <h2>Cuisinier à domicile : l'art de bien manger sans quitter sa maison</h2>
+            <p>Dans un Maroc en pleine transformation, où le rythme de vie s'accélère, faire appel à un cuisinier à domicile s'impose comme une solution moderne et efficace pour concilier alimentation saine, gain de temps et confort au quotidien.</p>
+            <span class="p-read">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="post" href="https://www.mgexpert.ma/2025/04/09/elementor-1531/" data-c="nounou">
+          <div class="p-img"><img loading="lazy" src="images/nounou.jpg" alt=""></div>
+          <div class="p-body">
+            <div class="p-meta"><span class="p-cat">Nounou</span><time datetime="2025-04-09">9 avril 2025</time><span class="p-min"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 min</span></div>
+            <h2>Pourquoi de plus en plus de familles font appel à une nounou à domicile</h2>
+            <p>Dans un monde où les rythmes professionnels sont de plus en plus intenses et les structures de garde parfois saturées, la nounou à domicile s'impose comme une solution idéale pour de nombreuses familles.</p>
+            <span class="p-read">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="post" href="https://www.mgexpert.ma/2025/04/09/nounou-a-domicile-la-solution-de-garde-ideale-pour-un-enfant-epanoui/" data-c="nounou">
+          <div class="p-img"><img loading="lazy" src="images/hero-nounou.jpg" alt=""></div>
+          <div class="p-body">
+            <div class="p-meta"><span class="p-cat">Nounou</span><time datetime="2025-04-09">9 avril 2025</time><span class="p-min"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 min</span></div>
+            <h2>Nounou à domicile : la solution de garde idéale pour un enfant épanoui</h2>
+            <p>L'un des principaux avantages de la garde à domicile est que l'enfant reste dans un environnement qu'il connaît bien : sa maison. Cela réduit le stress lié à la séparation et permet une routine stable et rassurante.</p>
+            <span class="p-read">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="topics">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Passez à l'action</span>
+        <h2>Un article vous a convaincu ?</h2>
+        <p>Découvrez le service correspondant, ou demandez une consultation gratuite : nous vous proposons des profils sous 24h.</p>
+      </div>
+      <div class="topic-links">
+        <a href="services.html#femme-de-menage">Femme de ménage <span>→</span></a>
+        <a href="services.html#cuisiniere">Cuisinier(ère) <span>→</span></a>
+        <a href="services.html#nounou">Nounou <span>→</span></a>
+        <a href="index.html#consultation" style="background:var(--pink);color:#fff">Consultation gratuite <span style="color:#fff">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <div class="ft-logo"><img src="https://www.mgexpert.ma/wp-content/uploads/2025/01/logo-3.png" alt="MG Expert Service"></div>
+        <p>Spécialistes du recrutement fiable de personnel de maison, avec garantie 12 mois et service client 7j/7, alliant sécurité et satisfaction.</p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="nouvelles.html">Nouvelles</a></li>
+          <li><a href="https://www.mgexpert.ma/coursier-2/">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <ul>
+          <li>Lun – Ven : 9h00 – 17h00</li>
+          <li>Samedi : 10h00 – 18h00</li>
+          <li>Dimanche : fermé</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>55 Bd Zerktouni, 1er étage, appt 3<br>Casablanca</li>
+          <li><a href="tel:+212665378868">+212 665-378868</a></li>
+          <li><a href="mailto:contact@mgexpert.ma">contact@mgexpert.ma</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2025 MG Expert Service. Tous droits réservés.</span>
+      <span>Casablanca, Maroc</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://api.whatsapp.com/send?phone=212665378868" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
+</a>
+
+<script>
+  const tabs=document.querySelectorAll('.tab'), posts=document.querySelectorAll('.post');
+  tabs.forEach(t=>t.addEventListener('click',()=>{
+    tabs.forEach(x=>x.classList.toggle('on',x===t));
+    posts.forEach(p=>p.classList.toggle('hide',t.dataset.f!=='all'&&p.dataset.c!==t.dataset.f));
+  }));
+</script>
+</body>
+</html>
