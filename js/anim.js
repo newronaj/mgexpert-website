@@ -5,7 +5,7 @@
   const SEL = [
     '.sec-head', '.head-row', '.trust-item', '.pcard', '.svc', '.step', '.rev', '.intl .wrap > *',
     '.ma-band .wrap > *', '.cta-box', '.consult-sec .wrap > *', '.gallery img',
-    '.page-hero .wrap > *', '.pano', '.statement blockquote', '.two-col p', '.dom-head', '.dom',
+    '.page-hero .wrap > *', '.pano', '.statement blockquote', '.st-img', '.two-col p', '.dom-head', '.dom',
     '.guarantee .wrap > *', '.vrow b', '.values-t p', '.faq .side', '.qa', '.end-cta .wrap > *',
     '.svc-row', '.fmt', '.qcard', '.nf-box',
     '.mast .kicker', '.mast h1', '.mast p', '.mast .tabs', '.post', '.topics .wrap > div', '.topic-links a',
