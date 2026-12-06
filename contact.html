@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact – MG Expert Service | Casablanca</title>
+<meta name="description" content="Contactez MG Expert Service : +212 665-378868 (appel et WhatsApp), contact@mgexpert.ma, 55 Bd Zerktouni, Casablanca. Consultation gratuite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .ct-hero{padding:72px 0 40px}
+  .ct-hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:end}
+  .ct-hero h1{font-size:clamp(2.6rem,5.4vw,4.4rem);line-height:1.02}
+  .ct-hero h1 em{font-style:italic;font-weight:500;color:var(--pink)}
+  .ct-hero p{color:var(--ink-2);font-size:1.06rem}
+  .status{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 12px;font-size:.9rem;font-weight:500;margin-bottom:22px;box-shadow:0 1px 2px rgba(30,35,64,.05)}
+  .status .led{width:10px;height:10px;border-radius:50%;background:#9aa0b5;position:relative}
+  .status.open .led{background:#22C55E}
+  .status.open .led::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #22C55E;opacity:.5;animation:ping 1.8s infinite}
+  @keyframes ping{0%{transform:scale(.6);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+  .status small{color:var(--muted);font-weight:400}
+
+  /* Big contact tiles */
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:20px 0 90px}
+  .tile{border-radius:26px;padding:30px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+  .tile:hover{transform:translateY(-4px);box-shadow:0 24px 40px -20px rgba(30,35,64,.45)}
+  .tile .t-ico{width:54px;height:54px;border-radius:16px;background:rgba(255,255,255,.16);display:grid;place-items:center}
+  .tile .t-ico svg{width:26px;height:26px}
+  .tile small{display:block;opacity:.8;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-bottom:6px}
+  .tile b{font-family:Fraunces,serif;font-size:1.65rem;font-weight:600;line-height:1.15;word-break:break-word}
+  .tile .go{position:absolute;top:28px;right:28px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;transition:background .2s,transform .2s}
+  .tile .go svg{width:18px;height:18px}
+  .tile:hover .go{background:#fff;color:var(--ink);transform:rotate(-45deg)}
+  .t-call{background:var(--ink)}
+  .t-wa{background:#1FA855}
+  .t-mail{background:var(--pink)}
+
+  /* Form + info */
+  .ct-main{background:#fff;border-top:1px solid var(--line);padding:90px 0}
+  .ct-main .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}
+  .ct-form h2{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:8px}
+  .ct-form > p{color:var(--ink-2);margin-bottom:28px}
+  .ct-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .ct-form .field{margin-bottom:16px}
+  .ct-form label{display:block;font-size:.84rem;font-weight:600;margin-bottom:7px;color:var(--ink-2)}
+  .ct-form input,.ct-form select,.ct-form textarea{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;font:inherit;background:var(--bg);color:var(--ink);transition:border .15s,box-shadow .15s,background .15s}
+  .ct-form input:focus,.ct-form select:focus,.ct-form textarea:focus{outline:none;border-color:var(--pink);background:#fff;box-shadow:0 0 0 4px rgba(232,85,154,.12)}
+  .ct-form textarea{min-height:140px;resize:vertical}
+  .via{display:flex;gap:10px;margin:6px 0 22px;flex-wrap:wrap}
+  .via label{margin:0;cursor:pointer}
+  .via input{position:absolute;opacity:0;width:0;height:0}
+  .via span{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border:1px solid var(--line);border-radius:999px;font-weight:500;color:var(--ink-2);transition:all .2s}
+  .via span svg{width:18px;height:18px}
+  .via input:checked + span{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .via input:focus-visible + span{box-shadow:0 0 0 4px rgba(232,85,154,.25)}
+  .ct-form .btn{padding:16px 28px}
+  .ct-form .note{font-size:.84rem;color:var(--muted);margin-top:12px}
+
+  .info{background:var(--bg);border:1px solid var(--line);border-radius:24px;overflow:hidden;position:sticky;top:110px}
+  .info .map{display:block;width:100%;height:230px;border:0;filter:saturate(.75)}
+  .info .blk{padding:24px 26px;border-top:1px solid var(--line)}
+  .info h3{font-family:Inter,sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pink-600);font-weight:600;margin-bottom:10px}
+  .info address{font-style:normal;color:var(--ink);line-height:1.6}
+  .info .dir{display:inline-block;margin-top:10px;font-weight:600;font-size:.9rem;border-bottom:2px solid var(--pink)}
+  .hours{list-style:none;display:grid;gap:8px}
+  .hours li{display:flex;justify-content:space-between;color:var(--ink-2);font-size:.95rem;padding:2px 8px;margin:0 -8px;border-radius:8px}
+  .hours li b{color:var(--ink);font-weight:600}
+  .hours li.today{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(30,35,64,.06)}
+
+  @media (max-width:980px){
+    .ct-hero .wrap,.ct-main .wrap{grid-template-columns:1fr}
+    .ct-hero .wrap{gap:20px}
+    .tiles{grid-template-columns:1fr}
+    .tile{min-height:0;gap:26px}
+    .info{position:static}
+  }
+  @media (max-width:640px){.ct-form .row2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">
+      <a href="tel:+212665378868">+212 665-378868</a>
+      <a href="mailto:contact@mgexpert.ma">contact@mgexpert.ma</a>
+    </div>
+    <div class="tb-right">Lun–Ven 9h–17h · Sam 10h–18h</div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a href="index.html" class="logo"><img src="https://www.mgexpert.ma/wp-content/uploads/2025/01/logo-3.png" alt="MG Expert Service"></a>
+    <nav class="main" id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="services.html">Services</a>
+      <a href="nouvelles.html">Nouvelles</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="hdr-cta">
+      <a href="tel:+212665378868" class="btn btn-ghost">Appeler</a>
+      <a href="#formulaire" class="btn btn-primary">Écrivez-nous</a>
+      <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="ct-hero">
+    <div class="wrap">
+      <div>
+        <div class="status" id="status"><span class="led"></span><span id="statusTxt">Horaires d'ouverture</span></div>
+        <h1>Contactez-nous <em>dès maintenant</em>&nbsp;!</h1>
+      </div>
+      <p>Une question ? Un besoin spécifique ? MG Expert Service est à votre disposition pour vous accompagner dans votre recherche de personnel de maison qualifié. Que ce soit pour en savoir plus sur nos services, obtenir des conseils ou démarrer votre recrutement, notre équipe est prête à vous répondre avec réactivité et professionnalisme.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="tiles">
+      <a class="tile t-call" href="tel:+212665378868">
+        <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <div class="t-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></div>
+        <div><small>Appelez-nous</small><b>+212 665-378868</b></div>
+      </a>
+      <a class="tile t-wa" href="https://api.whatsapp.com/send?phone=212665378868" target="_blank" rel="noopener">
+        <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <div class="t-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg></div>
+        <div><small>WhatsApp</small><b>Discuter maintenant</b></div>
+      </a>
+      <a class="tile t-mail" href="mailto:contact@mgexpert.ma">
+        <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <div class="t-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+        <div><small>Écrivez-nous</small><b>contact@mgexpert.ma</b></div>
+      </a>
+    </div>
+  </div>
+
+  <section class="ct-main" id="formulaire">
+    <div class="wrap">
+      <form class="ct-form" id="ctForm" novalidate>
+        <span class="eyebrow">Formulaire</span>
+        <h2>Envoyez-nous un message</h2>
+        <p>Remplissez le formulaire, choisissez comment l'envoyer, et nous vous répondons rapidement.</p>
+        <div class="row2">
+          <div class="field"><label for="c-name">Nom &amp; prénom *</label><input id="c-name" required autocomplete="name"></div>
+          <div class="field"><label for="c-tel">Téléphone *</label><input id="c-tel" type="tel" required autocomplete="tel" placeholder="06 …"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="c-mail">Email</label><input id="c-mail" type="email" autocomplete="email" placeholder="vous@email.com"></div>
+          <div class="field"><label for="c-svc">Sujet</label>
+            <select id="c-svc">
+              <option>Demande d'information</option>
+              <option>Femme de ménage</option><option>Nounou</option><option>Baby-sitter</option><option>Cuisinier(ère)</option>
+              <option>Garde-malade</option><option>Nounou-bonne</option><option>Gouvernante</option><option>Grand ménage</option><option>Chauffeur</option>
+              <option>Autre</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="c-msg">Message *</label><textarea id="c-msg" required placeholder="Décrivez votre besoin : horaires, ville, nombre d'enfants, langues…"></textarea></div>
+        <label style="font-size:.84rem;font-weight:600;color:var(--ink-2)">Envoyer par</label>
+        <div class="via">
+          <label><input type="radio" name="via" value="wa" checked><span><svg style="color:#1FA855" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>WhatsApp</span></label>
+          <label><input type="radio" name="via" value="mail"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</span></label>
+        </div>
+        <button class="btn btn-primary" type="submit">Envoyer le message
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <p class="note" id="formNote">* Champs obligatoires. Votre message s'ouvre dans WhatsApp ou votre messagerie, prêt à être envoyé.</p>
+      </form>
+
+      <aside class="info">
+        <iframe class="map" title="Carte : 55 Bd Zerktouni, Casablanca" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=55+Boulevard+Zerktouni,+Casablanca,+Maroc&amp;z=15&amp;output=embed"></iframe>
+        <div class="blk">
+          <h3>Notre bureau</h3>
+          <address>55 Bd Zerktouni, 1er étage, appt 3<br>Casablanca, Maroc</address>
+          <a class="dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=55+Boulevard+Zerktouni+Casablanca" target="_blank" rel="noopener">Itinéraire →</a>
+        </div>
+        <div class="blk">
+          <h3>Horaires</h3>
+          <ul class="hours" id="hours">
+            <li data-d="1,2,3,4,5">Lundi – Vendredi <b>9h00 – 17h00</b></li>
+            <li data-d="6">Samedi <b>10h00 – 18h00</b></li>
+            <li data-d="0">Dimanche <b>Fermé</b></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <div class="ft-logo"><img src="https://www.mgexpert.ma/wp-content/uploads/2025/01/logo-3.png" alt="MG Expert Service"></div>
+        <p>Spécialistes du recrutement fiable de personnel de maison, avec garantie 12 mois et service client 7j/7, alliant sécurité et satisfaction.</p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="nouvelles.html">Nouvelles</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <ul>
+          <li>Lun – Ven : 9h00 – 17h00</li>
+          <li>Samedi : 10h00 – 18h00</li>
+          <li>Dimanche : fermé</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>55 Bd Zerktouni, 1er étage, appt 3<br>Casablanca</li>
+          <li><a href="tel:+212665378868">+212 665-378868</a></li>
+          <li><a href="mailto:contact@mgexpert.ma">contact@mgexpert.ma</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2025 MG Expert Service. Tous droits réservés.</span>
+      <span>Casablanca, Maroc</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://api.whatsapp.com/send?phone=212665378868" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
+</a>
+
+<script>
+  // Open / closed status, in Casablanca time
+  (function(){
+    const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Casablanca',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    const get=t=>parts.find(p=>p.type===t).value;
+    const day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(get('weekday'));
+    const mins=(+get('hour')%24)*60+(+get('minute'));
+    const sched={1:[540,1020],2:[540,1020],3:[540,1020],4:[540,1020],5:[540,1020],6:[600,1080]};
+    const fmt=m=>Math.floor(m/60)+'h'+(m%60?String(m%60).padStart(2,'0'):'');
+    const el=document.getElementById('status'), txt=document.getElementById('statusTxt');
+    const s=sched[day];
+    if(s&&mins>=s[0]&&mins<s[1]){el.classList.add('open');txt.innerHTML='Ouvert maintenant <small>· jusqu\'à '+fmt(s[1])+'</small>';}
+    else{
+      let label='';
+      if(s&&mins<s[0]) label="aujourd'hui à "+fmt(s[0]);
+      else{for(let k=1;k<=7;k++){const d=(day+k)%7;if(sched[d]){label=(k===1?'demain':['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'][d])+' à '+fmt(sched[d][0]);break;}}}
+      txt.innerHTML='Fermé <small>· ouvre '+label+' · WhatsApp 7j/7</small>';
+    }
+    document.querySelectorAll('#hours li').forEach(li=>{if(li.dataset.d.split(',').includes(String(day)))li.classList.add('today')});
+  })();
+
+  // Form: send via WhatsApp or email
+  document.getElementById('ctForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const f=e.target, v=id=>document.getElementById(id).value.trim();
+    const missing=['c-name','c-tel','c-msg'].filter(id=>!v(id));
+    if(missing.length){document.getElementById(missing[0]).focus();document.getElementById('formNote').textContent='Merci de remplir les champs obligatoires (*).';return;}
+    const body=`Nom : ${v('c-name')}\nTéléphone : ${v('c-tel')}\nEmail : ${v('c-mail')}\nSujet : ${v('c-svc')}\n\n${v('c-msg')}`;
+    if(f.via.value==='wa') window.open('https://api.whatsapp.com/send?phone=212665378868&text='+encodeURIComponent('Bonjour MG Expert Service,\n\n'+body),'_blank');
+    else location.href='mailto:contact@mgexpert.ma?subject='+encodeURIComponent('Contact site – '+v('c-svc'))+'&body='+encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>
