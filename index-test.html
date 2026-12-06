@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MG Expert Service – Test homepage</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#111214;--ink-2:#55585f;--line:#e4e4e8;--bg:#f1f1f4;--pink:#E8559A;--w:1200px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--w);margin:0 auto;padding:0 40px}
+  .lbl{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;font-weight:500}
+  .bar{display:block;width:62px;height:2px;background:linear-gradient(90deg,var(--pink) 0 40%,var(--line) 40%);margin-bottom:28px}
+  .pill{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 34px;border-radius:999px;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600;transition:background .25s,color .25s,transform .25s}
+  .pill.dark{background:var(--ink);color:#fff}
+  .pill.dark:hover{background:var(--pink)}
+  .pill.light{background:#fff;color:var(--ink)}
+  .pill.light:hover{background:var(--pink);color:#fff}
+  .pill.ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+  .pill.ghost:hover{background:#fff;color:var(--ink)}
+  h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.15}
+
+  /* header */
+  .hdr{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s}
+  .hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:96px;border-bottom:1px solid rgba(255,255,255,.18);transition:height .3s,border-color .3s}
+  .hdr .logo img{height:40px;transition:filter .3s}
+  .hdr-r{display:flex;align-items:center;gap:22px}
+  .ic{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;color:#fff;transition:all .3s}
+  .ic svg{width:17px;height:17px}
+  .menu-btn{width:44px;height:44px;background:none;border:0;border-left:1px solid rgba(255,255,255,.25);padding-left:22px;cursor:pointer;display:grid;gap:6px;align-content:center;box-sizing:content-box}
+  .menu-btn i{display:block;height:2px;background:#fff;border-radius:2px;transition:background .3s}
+  .menu-btn i:nth-child(1){width:26px}.menu-btn i:nth-child(2){width:18px}.menu-btn i:nth-child(3){width:26px}
+  .hdr.solid{background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+  .hdr.solid .wrap{height:76px;border-color:transparent}
+  .hdr.solid .ic{color:var(--ink);border-color:var(--line)}
+  .hdr.solid .menu-btn{border-color:var(--line)}
+  .hdr.solid .menu-btn i{background:var(--ink)}
+  .hdr:not(.solid) .pill.light{background:#fff}
+  .hdr.solid .pill.light{background:var(--ink);color:#fff}
+  .drawer{position:fixed;inset:0;z-index:60;background:var(--ink);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 10vw;transform:translateY(-100%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+  .drawer.open{transform:none}
+  .drawer a{font-size:clamp(2rem,6vw,4rem);font-weight:600;letter-spacing:-.02em;line-height:1.3;opacity:.55;transition:opacity .2s}
+  .drawer a:hover{opacity:1}
+  .drawer .x{position:absolute;top:30px;right:40px;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer}
+
+  /* hero slider */
+  .hero{position:relative;height:100vh;min-height:680px;overflow:hidden;background:#6b6f78;color:#fff}
+  .slide{position:absolute;inset:0;opacity:0;transition:opacity 1s ease}
+  .slide.on{opacity:1}
+  .slide img{width:100%;height:100%;object-fit:cover;filter:grayscale(.25) brightness(.62)}
+  .hero::before{content:"";position:absolute;z-index:1;width:min(64vw,720px);aspect-ratio:1;border-radius:50%;left:50%;top:52%;transform:translate(-50%,-50%);background:rgba(255,255,255,.14);pointer-events:none}
+  .hero-c{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 40px}
+  .hero-c .rule{width:58px;height:2px;background:rgba(255,255,255,.6);margin-bottom:34px}
+  .hero-c h1{font-size:clamp(2.4rem,5.4vw,4.6rem);max-width:900px;margin-bottom:40px;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+  .hero-t{transition:opacity .5s,transform .5s}
+  .hero-t.out{opacity:0;transform:translateY(16px)}
+  .arrow{position:absolute;z-index:3;top:50%;width:150px;height:150px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;cursor:pointer;transform:translateY(-50%);transition:background .3s,border-color .3s}
+  .arrow:hover{background:rgba(255,255,255,.12);border-color:#fff}
+  .arrow svg{width:20px;height:20px;position:absolute;top:50%;transform:translateY(-50%)}
+  .arrow.prev{left:-75px}.arrow.prev svg{right:26px}
+  .arrow.next{right:-75px}.arrow.next svg{left:26px}
+
+  /* service cards overlapping hero */
+  .cards{position:relative;z-index:5;margin-top:-150px}
+  .cards .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+  .card{background:#fff;padding:44px 32px 36px;text-align:center;box-shadow:0 30px 60px rgba(17,18,20,.08);display:flex;flex-direction:column;align-items:center;transition:transform .3s}
+  .card:hover{transform:translateY(-8px)}
+  .card .lbl{color:var(--ink-2);padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid var(--line);width:100%}
+  .card p{font-size:.92rem;color:var(--ink-2);margin-bottom:26px;flex:1}
+  .card a{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:4px}
+  .card a:hover{color:var(--pink);border-color:var(--pink)}
+
+  /* about */
+  .about{padding:130px 0 0}
+  .about-img{height:520px;overflow:hidden}
+  .about-img img{width:100%;height:100%;object-fit:cover}
+  .about-txt{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;padding:80px 0 0}
+  .about-txt h2{font-size:clamp(2rem,3.4vw,2.9rem)}
+  .about-txt p{color:var(--ink-2);margin-bottom:34px;font-size:1.02rem}
+
+  /* stats */
+  .stats{padding:110px 0}
+  .stats .grid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}
+  .stat{padding:28px 30px 34px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--line)}
+  .stat:last-child{border-right:0}
+  .stat small{font-size:.72rem;letter-spacing:.2em;color:var(--ink-2)}
+  .stat div{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+  .stat b{font-size:3.1rem;font-weight:600;line-height:1;letter-spacing:-.02em}
+  .stat span{text-align:right;font-size:.9rem;line-height:1.35}
+
+  /* testimonial */
+  .quote{position:relative;padding:170px 0;color:#fff;text-align:center;overflow:hidden}
+  .quote img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.3) brightness(.4)}
+  .quote .wrap{position:relative;max-width:980px}
+  .quote blockquote{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:500;line-height:1.35;letter-spacing:-.01em;margin-bottom:44px}
+  .quote cite{font-style:normal;display:block;font-weight:600;font-size:1.05rem;margin-bottom:6px}
+  .quote .lbl{opacity:.7}
+
+  /* explore grid */
+  .explore{background:var(--bg);padding:120px 0}
+  .ex-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:60px;gap:30px}
+  .ex-head h2{font-size:clamp(2rem,3.4vw,2.9rem)}
+  .ex-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:70px 56px}
+  .ex{display:block}
+  .ex .im{overflow:hidden;aspect-ratio:4/4.3;margin-bottom:30px}
+  .ex .im img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+  .ex:hover .im img{transform:scale(1.06)}
+  .ex .meta{display:flex;align-items:center;justify-content:center;gap:22px;color:var(--ink-2);margin-bottom:14px}
+  .ex .meta i{width:70px;height:1px;background:#c9c9cf}
+  .ex h3{text-align:center;font-size:1.55rem;font-weight:500}
+
+  /* journal */
+  .journal{padding:130px 0}
+  .j-top{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;margin-bottom:70px}
+  .j-top h2{font-size:clamp(2rem,3.4vw,2.9rem)}
+  .j-top p{color:var(--ink-2);margin-bottom:34px}
+  .j-list{display:grid;grid-template-columns:repeat(4,1fr);gap:34px}
+  .post .im{aspect-ratio:1/1.05;overflow:hidden;margin-bottom:24px}
+  .post .im img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+  .post:hover .im img{transform:scale(1.06)}
+  .post .lbl{color:var(--ink-2);font-size:.66rem;display:block;margin-bottom:12px}
+  .post h3{font-size:1.08rem;font-weight:600;line-height:1.35}
+
+  /* cta */
+  .cta{background:var(--ink);color:#fff;padding:120px 0;text-align:center;position:relative;overflow:hidden}
+  .cta::before{content:"";position:absolute;width:560px;aspect-ratio:1;border-radius:50%;border:1px solid rgba(255,255,255,.08);left:50%;top:50%;transform:translate(-50%,-50%)}
+  .cta .wrap{position:relative;max-width:860px}
+  .cta .lbl{opacity:.6;display:block;margin-bottom:26px}
+  .cta h2{font-size:clamp(2rem,4vw,3.4rem);margin-bottom:44px}
+
+  /* footer */
+  footer{padding:100px 0 40px;background:#fff}
+  .f-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px;padding-bottom:70px;border-bottom:1px solid var(--line)}
+  .f-grid .logo img{height:44px;margin-bottom:24px}
+  .f-grid p{color:var(--ink-2);font-size:.92rem;max-width:340px}
+  .f-box{border:1px solid var(--line);padding:30px}
+  .f-box h4{font-size:1.15rem;font-weight:600;margin-bottom:4px}
+  .f-box small{color:var(--ink-2);display:block;margin-bottom:26px}
+  .f-box .lbl{font-size:.66rem;color:var(--ink-2);display:block;margin-bottom:6px}
+  .f-box a{font-weight:600;letter-spacing:.06em}
+  .f-box a:hover{color:var(--pink)}
+  .f-bot{display:flex;justify-content:space-between;padding-top:30px;color:var(--ink-2);gap:20px;flex-wrap:wrap}
+  .f-bot .lbl{font-size:.66rem}
+
+  /* reveal */
+  .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.slide,.hero-t{transition:none}}
+
+  @media (max-width:1000px){
+    .cards .wrap{grid-template-columns:1fr 1fr}
+    .stats .grid{grid-template-columns:1fr 1fr}
+    .stat:nth-child(2){border-right:0}
+    .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .j-list{grid-template-columns:1fr 1fr}
+    .about-txt,.j-top,.f-grid{grid-template-columns:1fr;gap:30px}
+    .arrow{width:110px;height:110px}.arrow.prev{left:-55px}.arrow.next{right:-55px}
+    .arrow.prev svg{right:18px}.arrow.next svg{left:18px}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 22px}
+    .hdr .pill{display:none}
+    .hero{min-height:620px}
+    .arrow{width:72px;height:72px}.arrow.prev{left:-36px}.arrow.next{right:-36px}
+    .arrow.prev svg{right:10px}.arrow.next svg{left:10px}
+    .arrow svg{width:16px;height:16px}
+    .cards{margin-top:-90px}
+    .cards .wrap,.ex-grid,.j-list{grid-template-columns:1fr}
+    .about-img{height:300px}
+    .stats .grid{grid-template-columns:1fr}
+    .stat{border-right:0;border-bottom:1px solid var(--line);min-height:150px}
+    .stat:last-child{border-bottom:0}
+    .ex-head{flex-direction:column;align-items:flex-start}
+    .about,.stats,.explore,.journal,.cta{padding:80px 0}
+    .quote{padding:110px 0}
+  }
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="index-test.html"><img id="hdrLogo" src="images/logo-dark.png" alt="MG Expert Service"></a>
+    <div class="hdr-r">
+      <a class="ic" href="tel:+212665378868" aria-label="Appeler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+      <a class="pill light" href="https://api.whatsapp.com/send?phone=212665378868">Parlons-en</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<nav class="drawer" id="drawer" aria-label="Menu">
+  <button class="x" id="menuX" aria-label="Fermer">×</button>
+  <a href="index.html">Accueil</a>
+  <a href="a-propos.html">À propos</a>
+  <a href="services.html">Services</a>
+  <a href="nouvelles.html">Nouvelles</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<main id="top">
+  <!-- Hero slider -->
+  <section class="hero" id="hero">
+    <div class="slide on"><img src="images/hero-nounou.jpg" alt=""></div>
+    <div class="slide"><img src="images/hero-gouvernante.jpg" alt=""></div>
+    <div class="slide"><img src="images/hero-cuisiniere.jpg" alt=""></div>
+    <div class="hero-c">
+      <span class="rule"></span>
+      <div class="hero-t" id="heroT">
+        <h1 id="heroH">Le personnel de maison de confiance, trouvé pour vous</h1>
+      </div>
+      <a class="pill ghost" href="services.html">Voir nos services</a>
+    </div>
+    <button class="arrow prev" data-d="-1" aria-label="Diapositive précédente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+    <button class="arrow next" data-d="1" aria-label="Diapositive suivante"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </section>
+
+  <!-- Service cards -->
+  <section class="cards">
+    <div class="wrap">
+      <div class="card rv"><span class="lbl">Ménage</span><p>Des femmes de ménage expérimentées et dignes de confiance pour la propreté et l'entretien de votre domicile.</p><a href="services.html#femme-de-menage">En savoir plus</a></div>
+      <div class="card rv"><span class="lbl">Enfants</span><p>Des nounous qualifiées et bienveillantes pour accompagner votre enfant au quotidien, en toute sécurité.</p><a href="services.html#nounou">En savoir plus</a></div>
+      <div class="card rv"><span class="lbl">Cuisine</span><p>Une cuisinière expérimentée, des plats sains et équilibrés adaptés à vos préférences.</p><a href="services.html#cuisiniere">En savoir plus</a></div>
+      <div class="card rv"><span class="lbl">Assistance</span><p>Des gardes-malades attentifs et qualifiés, dédiés au bien-être des personnes âgées.</p><a href="services.html#garde-malade">En savoir plus</a></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <div class="wrap">
+      <div class="about-img rv"><img src="images/equipe.jpg" alt="L'équipe MG Expert Service"></div>
+      <div class="about-txt">
+        <div class="rv"><span class="bar"></span><h2>L'excellence au service de votre quotidien</h2></div>
+        <div class="rv">
+          <p>Votre partenaire de confiance pour le recrutement et le placement de personnel de maison qualifié, au Maroc comme à l'international. Nous appliquons un processus de sélection rigoureux, garantissant des candidats qualifiés, fiables et adaptés à vos exigences.</p>
+          <a class="pill dark" href="a-propos.html">À propos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats">
+    <div class="wrap">
+      <div class="grid">
+        <div class="stat rv"><small>01</small><div><b>4,8</b><span>Avis<br>Google</span></div></div>
+        <div class="stat rv"><small>02</small><div><b>12</b><span>Mois de<br>garantie</span></div></div>
+        <div class="stat rv"><small>03</small><div><b>24h</b><span>Pour un<br>profil</span></div></div>
+        <div class="stat rv"><small>04</small><div><b>7j/7</b><span>Service<br>client</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial -->
+  <section class="quote">
+    <img src="images/hero-gardemalade.jpg" alt="">
+    <div class="wrap rv">
+      <blockquote>“Très professionnels, courtois et toujours à l'heure. J'adore leur service ! Je les recommande à tous ceux qui recherchent un service fiable et de qualité.”</blockquote>
+      <cite>Snake Snake</cite>
+      <span class="lbl">Avis Google</span>
+    </div>
+  </section>
+
+  <!-- Explore services -->
+  <section class="explore">
+    <div class="wrap">
+      <div class="ex-head rv">
+        <div><span class="bar"></span><h2>Nos profils</h2></div>
+        <a class="pill dark" href="services.html">Tous les services</a>
+      </div>
+      <div class="ex-grid">
+        <a class="ex rv" href="services.html#gouvernante"><div class="im"><img loading="lazy" src="images/gouvernante.jpg" alt=""></div><div class="meta"><span class="lbl">Maison</span><i></i><span class="lbl">Casablanca</span></div><h3>Gouvernante</h3></a>
+        <a class="ex rv" href="services.html#baby-sitter"><div class="im"><img loading="lazy" src="images/baby-sitter.jpg" alt=""></div><div class="meta"><span class="lbl">Enfants</span><i></i><span class="lbl">Casablanca</span></div><h3>Baby-sitter</h3></a>
+        <a class="ex rv" href="services.html#nounou-bonne"><div class="im"><img loading="lazy" src="images/nounou-bonne.jpg" alt=""></div><div class="meta"><span class="lbl">Enfants</span><i></i><span class="lbl">Casablanca</span></div><h3>Nounou-bonne</h3></a>
+        <a class="ex rv" href="services.html#grand-menage"><div class="im"><img loading="lazy" src="images/grand-menage.jpg" alt=""></div><div class="meta"><span class="lbl">Maison</span><i></i><span class="lbl">Casablanca</span></div><h3>Grand ménage</h3></a>
+        <a class="ex rv" href="services.html#garde-malade"><div class="im"><img loading="lazy" src="images/garde-malade.jpg" alt=""></div><div class="meta"><span class="lbl">Assistance</span><i></i><span class="lbl">Casablanca</span></div><h3>Garde-malade</h3></a>
+        <a class="ex rv" href="services.html#chauffeur"><div class="im"><img loading="lazy" src="images/chauffeur.jpg" alt=""></div><div class="meta"><span class="lbl">Assistance</span><i></i><span class="lbl">Casablanca</span></div><h3>Chauffeur</h3></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section class="journal">
+    <div class="wrap">
+      <div class="j-top">
+        <div class="rv"><span class="bar"></span><h2>Conseils et actualités</h2></div>
+        <div class="rv">
+          <p>Conseils et actualités pour bien choisir et bien vivre avec votre personnel de maison au Maroc.</p>
+          <a class="pill dark" href="nouvelles.html">Tous les articles</a>
+        </div>
+      </div>
+      <div class="j-list">
+        <a class="post rv" href="nouvelles.html"><div class="im"><img loading="lazy" src="images/news-menage.jpg" alt=""></div><span class="lbl">24 juin 2025</span><h3>Pourquoi faire appel à une femme de ménage professionnelle change votre quotidien ?</h3></a>
+        <a class="post rv" href="nouvelles.html"><div class="im"><img loading="lazy" src="images/news-cuisine.jpg" alt=""></div><span class="lbl">17 mai 2025</span><h3>Cuisinier à domicile : l'art de bien manger sans quitter sa maison</h3></a>
+        <a class="post rv" href="nouvelles.html"><div class="im"><img loading="lazy" src="images/news-nounou-1.jpg" alt=""></div><span class="lbl">9 avril 2025</span><h3>Pourquoi de plus en plus de familles font appel à une nounou à domicile</h3></a>
+        <a class="post rv" href="nouvelles.html"><div class="im"><img loading="lazy" src="images/news-nounou-2.jpg" alt=""></div><span class="lbl">9 avril 2025</span><h3>Nounou à domicile : la solution de garde idéale pour un enfant épanoui</h3></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap rv">
+      <span class="lbl">Consultation gratuite</span>
+      <h2>Trouvons ensemble la personne idéale pour votre foyer</h2>
+      <a class="pill light" href="https://api.whatsapp.com/send?phone=212665378868">Écrire sur WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="logo" href="index-test.html"><img src="images/logo.png" alt="MG Expert Service"></a>
+        <p>Spécialistes du recrutement fiable de personnel de maison, avec garantie 12 mois et service client 7j/7, alliant sécurité et satisfaction.</p>
+      </div>
+      <div class="f-box">
+        <h4>E-mail</h4><small>Réponse rapide, du lundi au samedi</small>
+        <span class="lbl">Écrivez-nous</span><a href="mailto:contact@mgexpert.ma">CONTACT@MGEXPERT.MA</a>
+      </div>
+      <div class="f-box">
+        <h4>Téléphone</h4><small>55 Bd Zerktouni, Casablanca</small>
+        <span class="lbl">Appelez-nous</span><a href="tel:+212665378868">+212 665-378868</a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span class="lbl">© <span id="yr">2026</span> MG Expert Service</span>
+      <span class="lbl">Lun–Ven 9h–17h · Sam 10h–18h</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // header turns solid after the hero
+  const hdr=document.getElementById('hdr'), logo=document.getElementById('hdrLogo');
+  const onScroll=()=>{const s=scrollY>innerHeight*0.75; hdr.classList.toggle('solid',s); logo.src=s?'images/logo.png':'images/logo-dark.png';};
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // menu drawer
+  const dr=document.getElementById('drawer');
+  document.getElementById('menuBtn').onclick=()=>dr.classList.add('open');
+  document.getElementById('menuX').onclick=()=>dr.classList.remove('open');
+  // hero slider
+  (function(){
+    const slides=[...document.querySelectorAll('.slide')], t=document.getElementById('heroT'), h=document.getElementById('heroH');
+    const heads=['Le personnel de maison de confiance, trouvé pour vous','Nounous, gouvernantes et aides à domicile qualifiées','Des professionnels fiables, vérifiés et expérimentés'];
+    let i=0,timer;
+    const go=k=>{slides[i].classList.remove('on'); i=(k+slides.length)%slides.length; slides[i].classList.add('on');
+      t.classList.add('out'); setTimeout(()=>{h.textContent=heads[i]; t.classList.remove('out');},450);};
+    const restart=()=>{clearInterval(timer); timer=setInterval(()=>go(i+1),6000);};
+    document.querySelectorAll('.arrow').forEach(b=>b.onclick=()=>{go(i+ +b.dataset.d); restart();});
+    restart();
+  })();
+  // reveal on scroll
+  (function(){
+    const els=[...document.querySelectorAll('.rv')];
+    if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return;}
+    const groups=new Map();
+    els.forEach(e=>{const p=e.parentElement,n=groups.get(p)||0;groups.set(p,n+1);e.style.transitionDelay=Math.min(n*100,400)+'ms';});
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+    els.forEach(e=>io.observe(e));
+  })();
+  document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
