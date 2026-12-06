@@ -125,6 +125,16 @@
     .dom .thumbs{grid-column:auto;margin-left:18px}
     .qa .ans{padding:0 0 24px 60px}
   }
+  /* Moroccan touches */
+  .ab-hero::before,.ab-hero::after{border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,1%2064.3,15.5%2085,15%2084.5,35.7%2099,50%2084.5,64.3%2085,85%2064.3,84.5%2050,99%2035.7,84.5%2015,85%2015.5,64.3%201,50%2015.5,35.7%2015,15%2035.7,15.5' fill='none' stroke='%23FFFFFF' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.09;animation:mz-spin-c 160s linear infinite}
+  .ab-hero::after{animation-direction:reverse;opacity:.06}
+  .pano img{border-radius:999px 999px 28px 28px / 260px 260px 28px 28px}
+  .vrow i{border-radius:0;width:16px;height:16px;clip-path:var(--star8);animation:mg-spin 10s linear infinite}
+  .vrow i:nth-of-type(2){animation-direction:reverse}
+  .dom .n{display:flex;align-items:flex-start;gap:6px}
+  .dom .n::after{content:"";width:14px;height:14px;margin-top:6px;clip-path:var(--star8);background:var(--teal);animation:mg-spin 12s linear infinite}
+  @media (max-width:640px){.pano img{border-radius:160px 160px 18px 18px / 70px 70px 18px 18px}}
+  @media (prefers-reduced-motion:reduce){.ab-hero::before,.ab-hero::after,.vrow i,.dom .n::after{animation:none}}
 </style>
 </head>
 <body>
@@ -226,6 +236,7 @@
     </div>
   </section>
 
+  <div class="mz-strip" aria-hidden="true"></div>
   <section class="values-t">
     <div class="wrap">
       <span class="eyebrow">Ce qui nous guide</span>

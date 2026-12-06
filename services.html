@@ -114,6 +114,13 @@
     .nf-box{padding:30px 24px}
     .svc-row{padding:40px 0}
   }
+  /* Moroccan touches */
+  .sv-hero{position:relative;overflow:hidden}
+  .sv-hero .mz-ring{width:340px;height:340px;left:-130px;top:-120px;opacity:.35}
+  .sv-hero .mz-deco{width:46px;height:46px;background:var(--teal);opacity:.25;left:44%;bottom:40px}
+  .m-tile{border-radius:50% 50% 14px 14px / 34% 34% 14px 14px}
+  .svc-img{border-radius:999px 999px 26px 26px / 200px 200px 26px 26px}
+  @media (max-width:640px){.m-tile{border-radius:50% 50% 10px 10px / 30% 30% 10px 10px}.svc-img{border-radius:200px 200px 20px 20px / 110px 110px 20px 20px}}
 </style>
 </head>
 <body>
@@ -150,6 +157,7 @@
 
 <main>
   <section class="sv-hero">
+    <span class="mz-ring" aria-hidden="true"></span><span class="mz-deco" aria-hidden="true"></span>
     <div class="wrap">
       <div>
         <div class="crumbs" style="font-size:.85rem;color:var(--muted);margin-bottom:20px"><a href="index.html">Accueil</a> <span style="margin:0 8px">/</span> Services</div>
@@ -176,6 +184,7 @@
     </div>
   </div>
 
+  <div class="mz-strip" aria-hidden="true"></div>
   <section class="svc-list">
     <div class="wrap">
       <article class="svc-row" id="femme-de-menage" data-cat="maison">
@@ -186,7 +195,7 @@
           <p>Chez MG Expert Service, nous vous proposons des femmes de ménage expérimentées et dignes de confiance pour assurer la propreté et l'entretien de votre domicile ou de votre espace professionnel. Nos professionnelles sont formées aux meilleures techniques de nettoyage et s'adaptent à vos besoins spécifiques.</p>
           <ul class="svc-tags"><li>Entretien régulier</li><li>Linge et repassage</li><li>Domicile ou bureau</li></ul>
           <div class="svc-actions">
-            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20femme%20de%20m%C3%A9nage." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20une%20femme%20de%20m%C3%A9nage." target="_blank" rel="noopener">Demander ce profil</a>
             <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
           </div>
         </div>
@@ -199,7 +208,7 @@
           <p>Nos nounous qualifiées et bienveillantes sont là pour accompagner votre enfant au quotidien, en toute sécurité. Avec MG Expert Service, bénéficiez d'un service de garde fiable, adapté à vos attentes et aux besoins de vos petits trésors.</p>
           <ul class="svc-tags"><li>Garde au quotidien</li><li>Éveil et jeux</li><li>Sécurité</li></ul>
           <div class="svc-actions">
-            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20nounou." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20une%20nounou." target="_blank" rel="noopener">Demander ce profil</a>
             <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
           </div>
         </div>
@@ -212,7 +221,7 @@
           <p>Vous cherchez une personne de confiance pour veiller sur vos enfants en votre absence ? Nos babysitters qualifiées et expérimentées sont là pour assurer leur bien-être, leur sécurité et leur épanouissement, tout en respectant votre mode de vie et vos attentes.</p>
           <ul class="svc-tags"><li>En votre absence</li><li>Soirées et week-ends</li><li>Bien-être des enfants</li></ul>
           <div class="svc-actions">
-            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20baby-sitter." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20une%20baby-sitter." target="_blank" rel="noopener">Demander ce profil</a>
             <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
           </div>
         </div>
@@ -225,7 +234,7 @@
           <p>Avec MG Expert Service, profitez des services d'une cuisinière expérimentée qui saura ravir vos papilles avec des plats sains et équilibrés, adaptés à vos préférences et à votre régime alimentaire.</p>
           <ul class="svc-tags"><li>Plats sains et équilibrés</li><li>Selon vos goûts</li><li>Régimes spécifiques</li></ul>
           <div class="svc-actions">
-            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20cuisinier%28%C3%A8re%29." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%20cuisinier%20ou%20une%20cuisini%C3%A8re." target="_blank" rel="noopener">Demander ce profil</a>
             <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
           </div>
         </div>
@@ -238,7 +247,7 @@
           <p>Nos gardes-malades sont des professionnels attentifs et qualifiés, dédiés au bien-être des personnes âgées ou en convalescence. Avec MG Expert Service, bénéficiez d'un accompagnement personnalisé pour assurer le confort et la sécurité de vos proches.</p>
           <ul class="svc-tags"><li>Personnes âgées</li><li>Convalescence</li><li>Confort et sécurité</li></ul>
           <div class="svc-actions">
-            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20garde-malade." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20une%20garde-malade." target="_blank" rel="noopener">Demander ce profil</a>
             <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
           </div>
         </div>
@@ -251,7 +260,7 @@
           <p>Le meilleur des deux rôles : une seule professionnelle qui s'occupe de vos enfants et de l'entretien de la maison. Faites-nous part de vos besoins, et nous mettons à votre disposition le personnel qualifié pour y répondre efficacement.</p>
           <ul class="svc-tags"><li>Enfants + maison</li><li>Polyvalente</li><li>Sur-mesure</li></ul>
           <div class="svc-actions">
-            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20nounou-bonne." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20une%20nounou-bonne." target="_blank" rel="noopener">Demander ce profil</a>
             <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
           </div>
         </div>
@@ -264,7 +273,7 @@
           <p>Une gouvernante à domicile est bien plus qu'une aide ménagère : c'est une véritable gestionnaire du foyer qui veille à son bon fonctionnement et au bien-être de toute la famille. Organisée et polyvalente, elle prend en charge les tâches essentielles pour vous offrir un environnement harmonieux et serein.</p>
           <ul class="svc-tags"><li>Gestion du foyer</li><li>Organisation</li><li>Supervision</li></ul>
           <div class="svc-actions">
-            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20gouvernante." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20une%20gouvernante." target="_blank" rel="noopener">Demander ce profil</a>
             <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
           </div>
         </div>
@@ -277,7 +286,7 @@
           <p>Un nettoyage en profondeur de votre domicile, réalisé par une équipe expérimentée : avant ou après un déménagement, après des travaux, ou simplement pour remettre toute la maison à neuf.</p>
           <ul class="svc-tags"><li>Nettoyage en profondeur</li><li>Après travaux</li><li>Déménagement</li></ul>
           <div class="svc-actions">
-            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20grand%20m%C3%A9nage." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20souhaite%20un%20grand%20m%C3%A9nage." target="_blank" rel="noopener">Demander ce profil</a>
             <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
           </div>
         </div>
@@ -290,7 +299,7 @@
           <p>Un chauffeur privé ponctuel et discret pour vos trajets du quotidien, les déplacements de vos enfants ou vos rendez-vous professionnels, en toute sécurité.</p>
           <ul class="svc-tags"><li>Trajets quotidiens</li><li>École et activités</li><li>Discrétion</li></ul>
           <div class="svc-actions">
-            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20chauffeur." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%20chauffeur." target="_blank" rel="noopener">Demander ce profil</a>
             <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
           </div>
         </div>

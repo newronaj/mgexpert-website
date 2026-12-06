@@ -93,7 +93,133 @@
     .info{position:static}
   }
   @media (max-width:640px){.ct-form .row2{grid-template-columns:1fr}}
+  /* Moroccan touches */
+  .ct-hero{position:relative;overflow:hidden}
+  .ct-hero .mz-ring{width:280px;height:280px;right:-60px;top:-90px;opacity:.35}
+  .ct-hero .mz-deco{width:38px;height:38px;background:var(--teal);opacity:.3;right:24%;bottom:20px}
+  .tile::after{content:"";position:absolute;width:170px;height:170px;right:-50px;bottom:-60px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,1%2064.3,15.5%2085,15%2084.5,35.7%2099,50%2084.5,64.3%2085,85%2064.3,84.5%2050,99%2035.7,84.5%2015,85%2015.5,64.3%201,50%2015.5,35.7%2015,15%2035.7,15.5' fill='none' stroke='%23FFFFFF' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.22;animation:mg-spin 40s linear infinite;pointer-events:none}
+  .tile:nth-child(2)::after{animation-direction:reverse}
+  .info .office{border-radius:999px 999px 0 0 / 140px 140px 0 0}
+  @media (prefers-reduced-motion:reduce){.tile::after{animation:none}}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "EmploymentAgency",
+ "@id": "https://www.mgexpert.ma/#business",
+ "name": "MG Expert Service",
+ "url": "https://www.mgexpert.ma/",
+ "logo": "https://www.mgexpert.ma/images/logo.png",
+ "image": "https://www.mgexpert.ma/images/og-image.jpg",
+ "description": "Nounous, femmes de ménage, cuisinières, gardes-malades : personnel de maison qualifié et vérifié à Casablanca. Garantie 12 mois, service client 7j/7.",
+ "telephone": "+212665378868",
+ "email": "contact@mgexpert.ma",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "55 Bd Zerktouni, 1er étage, appt 3",
+  "addressLocality": "Casablanca",
+  "addressCountry": "MA"
+ },
+ "areaServed": {
+  "@type": "Country",
+  "name": "Maroc"
+ },
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "opens": "09:00",
+   "closes": "17:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "Saturday",
+   "opens": "10:00",
+   "closes": "18:00"
+  }
+ ],
+ "contactPoint": {
+  "@type": "ContactPoint",
+  "telephone": "+212665378868",
+  "contactType": "customer service",
+  "availableLanguage": [
+   "French",
+   "Arabic"
+  ]
+ },
+ "makesOffer": [
+  {
+   "@type": "Offer",
+   "itemOffered": {
+    "@type": "Service",
+    "name": "Femme de ménage"
+   }
+  },
+  {
+   "@type": "Offer",
+   "itemOffered": {
+    "@type": "Service",
+    "name": "Nounou"
+   }
+  },
+  {
+   "@type": "Offer",
+   "itemOffered": {
+    "@type": "Service",
+    "name": "Baby-sitter"
+   }
+  },
+  {
+   "@type": "Offer",
+   "itemOffered": {
+    "@type": "Service",
+    "name": "Cuisinier(ère)"
+   }
+  },
+  {
+   "@type": "Offer",
+   "itemOffered": {
+    "@type": "Service",
+    "name": "Garde-malade"
+   }
+  },
+  {
+   "@type": "Offer",
+   "itemOffered": {
+    "@type": "Service",
+    "name": "Nounou-bonne"
+   }
+  },
+  {
+   "@type": "Offer",
+   "itemOffered": {
+    "@type": "Service",
+    "name": "Gouvernante"
+   }
+  },
+  {
+   "@type": "Offer",
+   "itemOffered": {
+    "@type": "Service",
+    "name": "Grand ménage"
+   }
+  },
+  {
+   "@type": "Offer",
+   "itemOffered": {
+    "@type": "Service",
+    "name": "Chauffeur"
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -129,6 +255,7 @@
 
 <main>
   <section class="ct-hero">
+    <span class="mz-ring" aria-hidden="true"></span><span class="mz-deco" aria-hidden="true"></span>
     <div class="wrap">
       <div>
         <div class="status" id="status"><span class="led"></span><span id="statusTxt">Horaires d'ouverture</span></div>

@@ -69,8 +69,6 @@
   .post.feat p{-webkit-line-clamp:5;font-size:1.04rem;flex:none}
   .post.feat .p-meta::before{content:"À la une";background:var(--ink);color:#fff;font-weight:600;padding:4px 11px;border-radius:999px}
 
-  .empty{display:none;text-align:center;color:var(--muted);padding:40px 0}
-
   /* Topics band */
   .topics{background:var(--pink-50);padding:80px 0}
   .topics .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:center}
@@ -92,6 +90,16 @@
     .posts{grid-template-columns:1fr}
     .topic-links{grid-template-columns:1fr}
   }
+  /* Moroccan touches */
+  .mast{position:relative;overflow:hidden;border-bottom:0}
+  .mast .kicker::before,.mast .kicker::after{width:12px;height:12px;background:var(--pink);clip-path:var(--star8);animation:mg-spin 10s linear infinite}
+  .mast .kicker::after{animation-direction:reverse}
+  .mast .mz-ring{width:300px;height:300px;right:-90px;top:-70px;opacity:.3}
+  .mast .mz-deco{width:60px;height:60px;background:var(--pink-50);left:8%;bottom:40px}
+  .p-img{margin:10px 10px 0;border-radius:999px 999px 14px 14px / 120px 120px 14px 14px}
+  .post.feat .p-img{margin:12px 0 12px 12px;border-radius:999px 999px 18px 18px / 220px 220px 18px 18px}
+  @media (max-width:900px){.post.feat .p-img{margin:12px 12px 0}}
+  @media (prefers-reduced-motion:reduce){.mast .kicker::before,.mast .kicker::after{animation:none}}
 </style>
 </head>
 <body>
@@ -128,6 +136,7 @@
 
 <main>
   <section class="mast">
+    <span class="mz-ring" aria-hidden="true"></span><span class="mz-deco" aria-hidden="true"></span>
     <div class="wrap">
       <div class="kicker">Le journal MG Expert</div>
       <h1>Nouvelles<em>.</em></h1>
@@ -141,6 +150,7 @@
     </div>
   </section>
 
+  <div class="mz-strip" aria-hidden="true"></div>
   <section class="posts-sec">
     <div class="wrap">
       <div class="posts">
