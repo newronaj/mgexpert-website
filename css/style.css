@@ -282,8 +282,8 @@
   .ft-btn.tel{border:1.5px solid rgba(255,255,255,.25);color:#fff}
   .ft-btn.tel:hover{border-color:#fff}
   .ft-grid{display:grid;grid-template-columns:1.3fr .7fr 1.4fr 1.2fr;gap:44px;padding:56px 0 52px}
-  .ft-logo{background:#fff;display:inline-flex;align-items:flex-end;justify-content:center;width:150px;height:118px;padding:0 14px 20px;border-radius:999px 999px 10px 10px;margin-bottom:22px}
-  .ft-logo img{height:40px}
+  .ft-logo{margin-bottom:22px}
+  .ft-logo img{height:54px;width:auto}
   .ft-brand p{max-width:300px}
   .ft-place{display:inline-flex;align-items:center;gap:10px;margin-top:20px;color:#fff;font-size:.88rem}
   .ft-place svg{width:26px;height:auto;border-radius:3px}
