@@ -69,6 +69,10 @@
   .tl li{text-align:center;position:relative}
   .tl-star{width:68px;height:68px;margin:0 auto 22px;background:var(--blue);color:#fff;clip-path:polygon(50.0% 0.0%,64.6% 14.7%,85.4% 14.6%,85.3% 35.4%,100.0% 50.0%,85.3% 64.6%,85.4% 85.4%,64.6% 85.3%,50.0% 100.0%,35.4% 85.3%,14.6% 85.4%,14.7% 64.6%,0.0% 50.0%,14.7% 35.4%,14.6% 14.6%,35.4% 14.7%);display:grid;place-items:center;font-family:Fraunces,serif;font-size:1.5rem;font-weight:600}
   .tl li:nth-child(2) .tl-star{background:var(--pink)}
+  .tl-star{animation:mg-spin 22s linear infinite}
+  .tl-star b{display:inline-block;font-weight:inherit;animation:mg-spin 22s linear infinite reverse}
+  .tl li:nth-child(2) .tl-star,.tl li:nth-child(2) .tl-star b{animation-direction:reverse}
+  .tl li:nth-child(2) .tl-star b{animation-direction:normal}
   .tl h3{font-family:Fraunces,serif;font-size:1.35rem;margin-bottom:8px}
   .tl p{color:var(--ink-2);max-width:280px;margin:0 auto}
 
@@ -256,9 +260,9 @@
     <div class="wrap">
       <h2>Un processus simple, rapide et sécurisé</h2>
       <ol class="tl">
-        <li><span class="tl-star">1</span><h3>Consultation gratuite</h3><p>Vous nous décrivez vos besoins : horaires, missions, langues, logement.</p></li>
-        <li><span class="tl-star">2</span><h3>Sélection et vérification</h3><p>Nous vérifions les références et vous présentons les meilleurs profils.</p></li>
-        <li><span class="tl-star">3</span><h3>Placement et suivi</h3><p>Votre employé(e) commence, et nous restons joignables 7j/7, avec une garantie de 12 mois.</p></li>
+        <li><span class="tl-star"><b>1</b></span><h3>Consultation gratuite</h3><p>Vous nous décrivez vos besoins : horaires, missions, langues, logement.</p></li>
+        <li><span class="tl-star"><b>2</b></span><h3>Sélection et vérification</h3><p>Nous vérifions les références et vous présentons les meilleurs profils.</p></li>
+        <li><span class="tl-star"><b>3</b></span><h3>Placement et suivi</h3><p>Votre employé(e) commence, et nous restons joignables 7j/7, avec une garantie de 12 mois.</p></li>
       </ol>
     </div>
   </section>
