@@ -263,3 +263,24 @@
   @keyframes mz-spin-c{from{transform:translateX(-50%) rotate(0)}to{transform:translateX(-50%) rotate(360deg)}}
   @media (prefers-reduced-motion:reduce){.mz-star,.mz-deco,.mz-ring{animation:none}}
   @media (max-width:640px){.mz-ring{opacity:.14!important}}
+  /* Language switch */
+  .lang{display:inline-flex;background:rgba(255,255,255,.08);border-radius:999px;padding:3px;gap:2px;flex:none}
+  .lang button{border:0;background:transparent;color:#C9CCE0;font:inherit;font-size:.78rem;font-weight:600;padding:3px 11px;border-radius:999px;cursor:pointer;line-height:1.4}
+  .lang button:hover{color:#fff}
+  .lang button.on{background:var(--pink);color:#fff}
+  .lang button[data-l="ar"]{font-family:"Noto Sans Arabic",Tahoma,sans-serif;font-size:.86rem}
+  .topbar .tb-end{display:flex;align-items:center;gap:18px}
+  /* Hide Google Translate's own bar and tooltips */
+  iframe.skiptranslate,.goog-te-banner-frame,#goog-gt-tt,.goog-te-balloon-frame,.VIpgJd-ZVi9od-ORHb-OEVmcd,.VIpgJd-ZVi9od-aZ2wEe-wOHMyf{display:none!important}
+  body{top:0!important}
+  font[style*="background-color"]{background:none!important;box-shadow:none!important}
+  /* Right-to-left once the page is in Arabic */
+  html.translated-rtl body{direction:rtl}
+  html.translated-rtl .topbar .wrap,html.translated-rtl .lang{direction:ltr}
+  html.lang-ar body{font-family:"Noto Sans Arabic",Inter,system-ui,sans-serif}
+  html.lang-ar h1,html.lang-ar h2,html.lang-ar h3,html.lang-ar h4,html.lang-ar .h-star b,html.lang-ar .vrow b{font-family:"Noto Kufi Arabic",Fraunces,serif;font-style:normal;letter-spacing:0}
+  html.lang-ar em{font-style:normal}
+  html.translated-rtl .topbar .wrap{direction:rtl}
+  html.translated-rtl .topbar a[href^="tel:"],html.translated-rtl .ft-btn[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
+  .topbar a,.topbar .tb-right{white-space:nowrap}
+  @media (max-width:1100px){html.translated-rtl .topbar .tb-right{display:none}}
