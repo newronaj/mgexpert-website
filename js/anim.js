@@ -12,7 +12,7 @@
     '.ct-hero .wrap > *', '.tile', '.ct-form', '.info',
     '.sl-head', '.sl-list li', '.h-steps h2', '.tl li', '.h-intl-card', '.h-rev .wrap > *',
     '.h-consult .wrap > *',
-    'footer .ft-grid > div'
+    '.ft-top > *', 'footer .ft-grid > div'
   ].join(',');
 
   const els = [...document.querySelectorAll(SEL)];
