@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nos services – MG Expert Service | Femme de ménage, nounou, cuisinière, chauffeur au Maroc</title>
+<meta name="description" content="Femme de ménage, nounou, baby-sitter, cuisinière, garde-malade, gouvernante, grand ménage, chauffeur : du personnel de maison qualifié, fiable et expérimenté avec MG Expert Service.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  /* Hero with mosaic index */
+  .sv-hero{padding:64px 0 80px;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
+  .sv-hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center}
+  .sv-hero h1{font-size:clamp(2.3rem,4.4vw,3.5rem);margin-bottom:20px}
+  .sv-hero h1 em{font-style:italic;font-weight:500;color:var(--pink)}
+  .sv-hero .lead{color:var(--ink-2);font-size:1.08rem;margin-bottom:28px;max-width:520px}
+  .sv-count{display:flex;gap:28px;color:var(--muted);font-size:.9rem}
+  .sv-count b{display:block;font-family:Fraunces,serif;font-size:2rem;color:var(--ink);line-height:1.1}
+  .mosaic{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .m-tile{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:1/1;display:block;animation:pop .6s both;animation-delay:var(--d)}
+  .m-tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .m-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(20,24,48,.78));transition:background .3s}
+  .m-tile span{position:absolute;left:12px;right:12px;bottom:10px;color:#fff;font-weight:600;font-size:.88rem;z-index:1}
+  .m-tile:hover img{transform:scale(1.08)}
+  .m-tile:hover::after{background:linear-gradient(180deg,rgba(232,85,154,.15) 0%,rgba(209,63,133,.85))}
+  @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+
+  /* Filter bar */
+  .filters{position:sticky;top:78px;z-index:40;background:rgba(255,251,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .filters .wrap{display:flex;align-items:center;gap:10px;height:68px;overflow-x:auto;scrollbar-width:none}
+  .filters .wrap::-webkit-scrollbar{display:none}
+  .filters .lbl{color:var(--muted);font-size:.88rem;margin-right:6px;white-space:nowrap}
+  .chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:9px 18px;border-radius:999px;font:inherit;font-size:.9rem;font-weight:500;cursor:pointer;white-space:nowrap;transition:all .2s}
+  .chip:hover{border-color:var(--pink);color:var(--ink)}
+  .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .chip i{font-style:normal;opacity:.55;margin-left:6px;font-size:.82rem}
+
+  /* Zigzag rows */
+  .svc-list{padding:40px 0 60px;scroll-margin-top:146px}
+  .svc-row[id]{scroll-margin-top:150px}
+  .svc-row{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:56px 0;border-bottom:1px solid var(--line);transition:opacity .3s}
+  .svc-row:last-child{border-bottom:0}
+  .svc-row:nth-child(even) .svc-img{order:2}
+  .svc-row.hide{display:none}
+  .svc-img{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:16/10;box-shadow:0 24px 50px -28px rgba(30,35,64,.4)}
+  .svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+  .svc-row:hover .svc-img img{transform:scale(1.04)}
+  .svc-num{position:absolute;top:16px;left:16px;background:#fff;color:var(--ink);font-family:Fraunces,serif;font-weight:600;font-size:1.05rem;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;box-shadow:var(--shadow)}
+  .svc-cat{display:inline-block;font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pink-600);margin-bottom:10px}
+  .svc-txt h2{font-size:clamp(1.9rem,3vw,2.5rem);margin-bottom:14px}
+  .svc-txt p{color:var(--ink-2);font-size:1.02rem;margin-bottom:20px}
+  .svc-tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+  .svc-tags li{display:flex;align-items:center;gap:7px;font-size:.88rem;color:var(--ink);background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:999px}
+  .svc-tags li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal)}
+  .svc-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+  .link-arrow{font-weight:600;color:var(--ink);border-bottom:2px solid var(--pink);padding-bottom:2px}
+  .link-arrow:hover{color:var(--pink-600)}
+
+  /* Formats */
+  .formats{background:var(--ink);color:#fff;padding:90px 0}
+  .formats .sec-head h2{color:#fff}
+  .formats .sec-head p{color:#C9CCE0}
+  .formats .eyebrow{color:#FFB4D6}
+  .fmt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .fmt{border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:32px;background:rgba(255,255,255,.03);transition:background .25s,border-color .25s}
+  .fmt:hover{background:rgba(255,255,255,.07);border-color:rgba(255,140,194,.5)}
+  .fmt svg{width:30px;height:30px;color:#FF8CC2;margin-bottom:18px}
+  .fmt h3{font-family:Fraunces,serif;font-size:1.5rem;font-weight:600;margin-bottom:6px}
+  .fmt p{color:#C9CCE0;font-size:.95rem}
+
+  /* FAQ cards */
+  .faq-cards{padding:100px 0}
+  .qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .qcard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px}
+  .qcard .q{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .qcard .q span{flex:none;width:34px;height:34px;border-radius:10px;background:var(--pink);color:#fff;display:grid;place-items:center;font-family:Fraunces,serif;font-weight:600}
+  .qcard h3{font-family:Inter,sans-serif;font-size:1.05rem;font-weight:600;letter-spacing:0;line-height:1.4}
+  .qcard p{color:var(--ink-2);font-size:.95rem}
+
+  /* Not found CTA */
+  .nf{padding:0 0 110px}
+  .nf-box{border:2px dashed #F1C6DA;border-radius:28px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;background:#fff}
+  .nf-box h2{font-size:clamp(1.6rem,2.8vw,2.2rem);margin-bottom:6px}
+  .nf-box p{color:var(--ink-2)}
+  .nf-box .btns{display:flex;gap:12px;flex-wrap:wrap}
+
+  @media (max-width:980px){
+    .sv-hero .wrap,.svc-row{grid-template-columns:1fr;gap:28px}
+    .svc-row:nth-child(even) .svc-img{order:0}
+    .fmt-grid,.qgrid{grid-template-columns:1fr 1fr}
+    .filters{top:78px}
+  }
+  @media (max-width:640px){
+    .fmt-grid,.qgrid{grid-template-columns:1fr}
+    .mosaic{gap:6px}
+    .m-tile span{font-size:.75rem;left:8px;bottom:6px}
+    .nf-box{padding:30px 24px}
+    .svc-row{padding:40px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">
+      <a href="tel:+212665378868">+212 665-378868</a>
+      <a href="mailto:contact@mgexpert.ma">contact@mgexpert.ma</a>
+    </div>
+    <div class="tb-right">Lun–Ven 9h–17h · Sam 10h–18h</div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a href="index.html" class="logo"><img src="images/logo.png" alt="MG Expert Service"></a>
+    <nav class="main" id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="nouvelles.html">Nouvelles</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="hdr-cta">
+      <a href="tel:+212665378868" class="btn btn-ghost">Appeler</a>
+      <a href="index.html#consultation" class="btn btn-primary">Consultation gratuite</a>
+      <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="sv-hero">
+    <div class="wrap">
+      <div>
+        <div class="crumbs" style="font-size:.85rem;color:var(--muted);margin-bottom:20px"><a href="index.html">Accueil</a> <span style="margin:0 8px">/</span> Services</div>
+        <span class="eyebrow">Nos services</span>
+        <h1>Une solution <span style="white-space:nowrap">sur-mesure</span> pour <em>votre tranquillité</em></h1>
+        <p class="lead">Chez MG Expert Service, nous facilitons votre quotidien en mettant à votre disposition du personnel de maison qualifié, fiable et expérimenté. Entretien du domicile, garde des enfants, repas ou chauffeur privé : nous sélectionnons les meilleurs profils pour répondre à vos exigences.</p>
+        <div class="sv-count">
+          <div><b>9</b>services</div>
+          <div><b>24h</b>pour un profil</div>
+          <div><b>12 mois</b>de garantie</div>
+        </div>
+      </div>
+      <div class="mosaic"><a href="#femme-de-menage" class="m-tile" style="--d:0ms"><img src="images/femme-de-menage.jpg" alt=""><span>Femme de ménage</span></a><a href="#nounou" class="m-tile" style="--d:60ms"><img src="images/nounou.jpg" alt=""><span>Nounou</span></a><a href="#baby-sitter" class="m-tile" style="--d:120ms"><img src="images/baby-sitter.jpg" alt=""><span>Baby-sitter</span></a><a href="#cuisiniere" class="m-tile" style="--d:180ms"><img src="images/cuisiniere.jpg" alt=""><span>Cuisinier(ère)</span></a><a href="#garde-malade" class="m-tile" style="--d:240ms"><img src="images/garde-malade.jpg" alt=""><span>Garde-malade</span></a><a href="#nounou-bonne" class="m-tile" style="--d:300ms"><img src="images/nounou-bonne.jpg" alt=""><span>Nounou-bonne</span></a><a href="#gouvernante" class="m-tile" style="--d:360ms"><img src="images/gouvernante.jpg" alt=""><span>Gouvernante</span></a><a href="#grand-menage" class="m-tile" style="--d:420ms"><img src="images/grand-menage.jpg" alt=""><span>Grand ménage</span></a><a href="#chauffeur" class="m-tile" style="--d:480ms"><img src="images/chauffeur.jpg" alt=""><span>Chauffeur</span></a></div>
+    </div>
+  </section>
+
+  <div class="filters">
+    <div class="wrap">
+      <span class="lbl">Filtrer :</span>
+      <button class="chip on" data-f="all">Tous<i>9</i></button>
+      <button class="chip" data-f="maison">Maison<i>5</i></button>
+      <button class="chip" data-f="enfants">Enfants<i>3</i></button>
+      <button class="chip" data-f="assistance">Assistance<i>2</i></button>
+    </div>
+  </div>
+
+  <section class="svc-list">
+    <div class="wrap">
+      <article class="svc-row" id="femme-de-menage" data-cat="maison">
+        <div class="svc-img"><img loading="lazy" src="images/femme-de-menage.jpg" alt="Femme de ménage"><span class="svc-num">01</span></div>
+        <div class="svc-txt">
+          <span class="svc-cat">Maison</span>
+          <h2>Femme de ménage</h2>
+          <p>Chez MG Expert Service, nous vous proposons des femmes de ménage expérimentées et dignes de confiance pour assurer la propreté et l'entretien de votre domicile ou de votre espace professionnel. Nos professionnelles sont formées aux meilleures techniques de nettoyage et s'adaptent à vos besoins spécifiques.</p>
+          <ul class="svc-tags"><li>Entretien régulier</li><li>Linge et repassage</li><li>Domicile ou bureau</li></ul>
+          <div class="svc-actions">
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20femme%20de%20m%C3%A9nage." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
+          </div>
+        </div>
+      </article>
+      <article class="svc-row" id="nounou" data-cat="enfants">
+        <div class="svc-img"><img loading="lazy" src="images/nounou.jpg" alt="Nounou"><span class="svc-num">02</span></div>
+        <div class="svc-txt">
+          <span class="svc-cat">Enfants</span>
+          <h2>Nounou</h2>
+          <p>Nos nounous qualifiées et bienveillantes sont là pour accompagner votre enfant au quotidien, en toute sécurité. Avec MG Expert Service, bénéficiez d'un service de garde fiable, adapté à vos attentes et aux besoins de vos petits trésors.</p>
+          <ul class="svc-tags"><li>Garde au quotidien</li><li>Éveil et jeux</li><li>Sécurité</li></ul>
+          <div class="svc-actions">
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20nounou." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
+          </div>
+        </div>
+      </article>
+      <article class="svc-row" id="baby-sitter" data-cat="enfants">
+        <div class="svc-img"><img loading="lazy" src="images/baby-sitter.jpg" alt="Baby-sitter"><span class="svc-num">03</span></div>
+        <div class="svc-txt">
+          <span class="svc-cat">Enfants</span>
+          <h2>Baby-sitter</h2>
+          <p>Vous cherchez une personne de confiance pour veiller sur vos enfants en votre absence ? Nos babysitters qualifiées et expérimentées sont là pour assurer leur bien-être, leur sécurité et leur épanouissement, tout en respectant votre mode de vie et vos attentes.</p>
+          <ul class="svc-tags"><li>En votre absence</li><li>Soirées et week-ends</li><li>Bien-être des enfants</li></ul>
+          <div class="svc-actions">
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20baby-sitter." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
+          </div>
+        </div>
+      </article>
+      <article class="svc-row" id="cuisiniere" data-cat="maison">
+        <div class="svc-img"><img loading="lazy" src="images/cuisiniere.jpg" alt="Cuisinier(ère)"><span class="svc-num">04</span></div>
+        <div class="svc-txt">
+          <span class="svc-cat">Maison</span>
+          <h2>Cuisinier(ère)</h2>
+          <p>Avec MG Expert Service, profitez des services d'une cuisinière expérimentée qui saura ravir vos papilles avec des plats sains et équilibrés, adaptés à vos préférences et à votre régime alimentaire.</p>
+          <ul class="svc-tags"><li>Plats sains et équilibrés</li><li>Selon vos goûts</li><li>Régimes spécifiques</li></ul>
+          <div class="svc-actions">
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20cuisinier%28%C3%A8re%29." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
+          </div>
+        </div>
+      </article>
+      <article class="svc-row" id="garde-malade" data-cat="assistance">
+        <div class="svc-img"><img loading="lazy" src="images/garde-malade.jpg" alt="Garde-malade"><span class="svc-num">05</span></div>
+        <div class="svc-txt">
+          <span class="svc-cat">Assistance</span>
+          <h2>Garde-malade</h2>
+          <p>Nos gardes-malades sont des professionnels attentifs et qualifiés, dédiés au bien-être des personnes âgées ou en convalescence. Avec MG Expert Service, bénéficiez d'un accompagnement personnalisé pour assurer le confort et la sécurité de vos proches.</p>
+          <ul class="svc-tags"><li>Personnes âgées</li><li>Convalescence</li><li>Confort et sécurité</li></ul>
+          <div class="svc-actions">
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20garde-malade." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
+          </div>
+        </div>
+      </article>
+      <article class="svc-row" id="nounou-bonne" data-cat="enfants maison">
+        <div class="svc-img"><img loading="lazy" src="images/nounou-bonne.jpg" alt="Nounou-bonne"><span class="svc-num">06</span></div>
+        <div class="svc-txt">
+          <span class="svc-cat">Enfants · Maison</span>
+          <h2>Nounou-bonne</h2>
+          <p>Le meilleur des deux rôles : une seule professionnelle qui s'occupe de vos enfants et de l'entretien de la maison. Faites-nous part de vos besoins, et nous mettons à votre disposition le personnel qualifié pour y répondre efficacement.</p>
+          <ul class="svc-tags"><li>Enfants + maison</li><li>Polyvalente</li><li>Sur-mesure</li></ul>
+          <div class="svc-actions">
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20nounou-bonne." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
+          </div>
+        </div>
+      </article>
+      <article class="svc-row" id="gouvernante" data-cat="maison">
+        <div class="svc-img"><img loading="lazy" src="images/gouvernante.jpg" alt="Gouvernante"><span class="svc-num">07</span></div>
+        <div class="svc-txt">
+          <span class="svc-cat">Maison</span>
+          <h2>Gouvernante</h2>
+          <p>Une gouvernante à domicile est bien plus qu'une aide ménagère : c'est une véritable gestionnaire du foyer qui veille à son bon fonctionnement et au bien-être de toute la famille. Organisée et polyvalente, elle prend en charge les tâches essentielles pour vous offrir un environnement harmonieux et serein.</p>
+          <ul class="svc-tags"><li>Gestion du foyer</li><li>Organisation</li><li>Supervision</li></ul>
+          <div class="svc-actions">
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20gouvernante." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
+          </div>
+        </div>
+      </article>
+      <article class="svc-row" id="grand-menage" data-cat="maison">
+        <div class="svc-img"><img loading="lazy" src="images/grand-menage.jpg" alt="Grand ménage"><span class="svc-num">08</span></div>
+        <div class="svc-txt">
+          <span class="svc-cat">Maison</span>
+          <h2>Grand ménage</h2>
+          <p>Un nettoyage en profondeur de votre domicile, réalisé par une équipe expérimentée : avant ou après un déménagement, après des travaux, ou simplement pour remettre toute la maison à neuf.</p>
+          <ul class="svc-tags"><li>Nettoyage en profondeur</li><li>Après travaux</li><li>Déménagement</li></ul>
+          <div class="svc-actions">
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20grand%20m%C3%A9nage." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
+          </div>
+        </div>
+      </article>
+      <article class="svc-row" id="chauffeur" data-cat="assistance">
+        <div class="svc-img"><img loading="lazy" src="images/chauffeur.jpg" alt="Chauffeur"><span class="svc-num">09</span></div>
+        <div class="svc-txt">
+          <span class="svc-cat">Assistance</span>
+          <h2>Chauffeur</h2>
+          <p>Un chauffeur privé ponctuel et discret pour vos trajets du quotidien, les déplacements de vos enfants ou vos rendez-vous professionnels, en toute sécurité.</p>
+          <ul class="svc-tags"><li>Trajets quotidiens</li><li>École et activités</li><li>Discrétion</li></ul>
+          <div class="svc-actions">
+            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20recherche%20un%28e%29%20chauffeur." target="_blank" rel="noopener">Demander ce profil</a>
+            <a class="link-arrow" href="index.html#consultation">Consultation gratuite →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="formats">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Ponctuel ou régulier</span>
+        <h2>Le rythme qui vous convient</h2>
+        <p>Nous proposons à la fois des services ponctuels et réguliers.</p>
+      </div>
+      <div class="fmt-grid">
+        <div class="fmt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Quelques heures</h3><p>Un coup de main ponctuel, une soirée, un événement.</p></div>
+        <div class="fmt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><h3>Quelques jours</h3><p>Une absence, un déménagement, une période chargée.</p></div>
+        <div class="fmt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg><h3>Long terme</h3><p>Un engagement régulier, avec une garantie de remplacement jusqu'à 12 mois.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-cards">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Des questions ?</h2>
+      </div>
+      <div class="qgrid">
+        <div class="qcard"><div class="q"><span>1</span><h3>Quels sont les critères de sélection du personnel ?</h3></div><p>Nous appliquons un processus de recrutement strict qui inclut la vérification des références, des entretiens approfondis et des tests de compétences selon le poste. Nous nous assurons que chaque candidat possède l'expérience, le savoir-faire et les qualités humaines nécessaires pour offrir un service fiable et professionnel.</p></div>
+        <div class="qcard"><div class="q"><span>2</span><h3>Puis-je choisir le profil du personnel qui me sera proposé ?</h3></div><p>Oui ! Après avoir défini vos besoins, nous vous présentons plusieurs profils soigneusement sélectionnés. Vous avez la possibilité d'échanger avec eux avant de faire votre choix final.</p></div>
+        <div class="qcard"><div class="q"><span>3</span><h3>Puis-je recruter du personnel pour une mission ponctuelle ?</h3></div><p>Bien sûr ! Nous proposons à la fois des services ponctuels et réguliers, que ce soit pour quelques heures, quelques jours ou un engagement à long terme.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="nf">
+    <div class="wrap">
+      <div class="nf-box">
+        <div>
+          <h2>Vous ne trouvez pas le profil recherché ?</h2>
+          <p>Décrivez-nous votre besoin : nous trouvons la personne qu'il vous faut.</p>
+        </div>
+        <div class="btns">
+          <a href="index.html#consultation" class="btn btn-primary">Consultation gratuite</a>
+          <a href="https://api.whatsapp.com/send?phone=212665378868" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="ft-zellige" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="ft-top">
+      <div>
+        <span class="ft-kicker"><i></i>Garantie 12 mois · Service client 7j/7</span>
+        <h2>Une question ? <em>Parlons-en.</em></h2>
+      </div>
+      <div class="ft-actions">
+        <a class="ft-btn wa" href="https://api.whatsapp.com/send?phone=212665378868"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>Écrire sur WhatsApp</a>
+        <a class="ft-btn tel" href="tel:+212665378868"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+212 665-378868</a>
+      </div>
+    </div>
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <div class="ft-logo"><img src="images/logo-dark.png" alt="MG Expert Service"></div>
+        <p>Spécialistes du recrutement fiable de personnel de maison, avec garantie 12 mois et service client 7j/7, alliant sécurité et satisfaction.</p>
+        <span class="ft-place"><svg viewBox="0 0 900 600" aria-hidden="true"><rect width="900" height="600" fill="#C1272D"/><path d="M450 150 538.17 421.35 307.34 253.65H592.66L361.83 421.35Z" fill="none" stroke="#006233" stroke-width="30"/></svg>Casablanca, Maroc</span>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="nouvelles.html">Nouvelles</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="ft-svc">
+          <li><a href="services.html#femme-de-menage">Femme de ménage</a></li>
+          <li><a href="services.html#nounou">Nounou</a></li>
+          <li><a href="services.html#baby-sitter">Baby-sitter</a></li>
+          <li><a href="services.html#cuisiniere">Cuisinier(ère)</a></li>
+          <li><a href="services.html#garde-malade">Garde-malade</a></li>
+          <li><a href="services.html#nounou-bonne">Nounou-bonne</a></li>
+          <li><a href="services.html#gouvernante">Gouvernante</a></li>
+          <li><a href="services.html#grand-menage">Grand ménage</a></li>
+          <li><a href="services.html#chauffeur">Chauffeur</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <ul class="ft-hours">
+          <li data-d="1-5"><span>Lun – Ven</span><b>9h00 – 17h00</b></li>
+          <li data-d="6"><span>Samedi</span><b>10h00 – 18h00</b></li>
+          <li data-d="0"><span>Dimanche</span><b>fermé</b></li>
+        </ul>
+        <ul class="ft-contact">
+          <li>55 Bd Zerktouni, 1er étage, appt 3, Casablanca</li>
+          <li><a href="mailto:contact@mgexpert.ma">contact@mgexpert.ma</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© <span class="ft-year">2026</span> MG Expert Service. Tous droits réservés.</span>
+      <a class="ft-up" href="#top">Haut de page <span>↑</span></a>
+    </div>
+  </div>
+  <script>
+    (function(){
+      var f=document.currentScript.parentElement;
+      var d=new Date(), w=new Intl.DateTimeFormat('en-US',{timeZone:'Africa/Casablanca',weekday:'short'}).format(d);
+      var n=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(w);
+      f.querySelectorAll('.ft-hours li').forEach(function(li){
+        var r=li.dataset.d.split('-').map(Number);
+        if(n>=r[0]&&n<=(r[1]==null?r[0]:r[1]))li.classList.add('today');
+      });
+      f.querySelector('.ft-year').textContent=d.getFullYear();
+      f.querySelector('.ft-up').addEventListener('click',function(e){e.preventDefault();scrollTo({top:0,behavior:'smooth'})});
+    })();
+  </script>
+</footer>
+
+<a class="wa-float" href="https://api.whatsapp.com/send?phone=212665378868" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
+</a>
+
+<script>
+  // Category filter
+  const chips=document.querySelectorAll('.chip'), rows=document.querySelectorAll('.svc-row');
+  chips.forEach(c=>c.addEventListener('click',()=>{
+    chips.forEach(x=>x.classList.toggle('on',x===c));
+    const f=c.dataset.f;
+    rows.forEach(r=>r.classList.toggle('hide',f!=='all'&&!r.dataset.cat.split(' ').includes(f)));
+    if(window.mgReplay) mgReplay([...rows].filter(r=>!r.classList.contains('hide')).slice(0,3));
+    document.querySelector('.svc-list').scrollIntoView({behavior:'smooth'});
+  }));
+</script>
+<script src="js/anim.js" defer></script>
+</body>
+</html>
