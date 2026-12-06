@@ -12,6 +12,7 @@
     '.ct-hero .wrap > *', '.tile', '.ct-form', '.info',
     '.sl-head', '.sl-list li', '.h-steps h2', '.tl li', '.h-intl-card', '.h-rev .wrap > *',
     '.h-consult .wrap > *',
+    '.art-hero .wrap > *', '.art-img', '.art-body > *', '.side-card', '.more-head', '.more-card',
     '.ft-top > *', 'footer .ft-grid > div'
   ].join(',');
 
