@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À propos – MG Expert Service | Personnel de maison au Maroc et à l'international</title>
+<meta name="description" content="MG Expert Service, votre partenaire de confiance pour le recrutement et le placement de personnel de maison qualifié, au Maroc et à l'international. Garantie de remplacement jusqu'à 12 mois.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  /* Dark editorial hero */
+  .ab-hero{background:var(--ink);color:#fff;text-align:center;padding:96px 0 210px;position:relative;overflow:hidden}
+  .ab-hero::before,.ab-hero::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.07)}
+  .ab-hero::before{width:900px;height:900px;left:50%;top:-520px;transform:translateX(-50%)}
+  .ab-hero::after{width:1300px;height:1300px;left:50%;top:-760px;transform:translateX(-50%)}
+  .ab-hero .eyebrow{color:#FFB4D6}
+  .ab-hero h1{font-size:clamp(2.6rem,6vw,5rem);max-width:900px;margin:0 auto 22px;line-height:1.05}
+  .ab-hero h1 em{font-style:italic;font-weight:500;color:#FF8CC2}
+  .ab-hero p{color:#C9CCE0;font-size:1.15rem;max-width:620px;margin:0 auto}
+  .pano{margin-top:-150px;position:relative;z-index:2}
+  .pano img{width:100%;aspect-ratio:2.9/1;object-fit:cover;border-radius:28px;box-shadow:0 40px 80px -30px rgba(30,35,64,.45)}
+  .pano figcaption{display:flex;justify-content:space-between;color:var(--muted);font-size:.85rem;margin-top:14px;padding:0 6px}
+
+  /* Statement */
+  .statement{padding:110px 0 90px}
+  .statement blockquote{font-family:Fraunces,serif;font-size:clamp(1.7rem,3.2vw,2.6rem);line-height:1.3;letter-spacing:-.015em;max-width:940px;margin-bottom:56px}
+  .statement blockquote em{font-style:italic;color:var(--pink)}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:56px;max-width:940px;color:var(--ink-2);font-size:1.04rem}
+  .two-col p:first-letter{}
+
+  /* Numbered domains */
+  .domains{padding:0 0 110px}
+  .dom-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:28px}
+  .dom-head h2{font-size:clamp(1.9rem,3.4vw,2.6rem)}
+  .dom-head p{color:var(--muted);max-width:360px}
+  .dom{display:grid;grid-template-columns:110px 1fr auto;align-items:center;gap:32px;padding:34px 8px;border-top:1px solid var(--line);transition:background .25s}
+  .dom:last-child{border-bottom:1px solid var(--line)}
+  .dom:hover{background:#fff}
+  .dom .n{font-family:Fraunces,serif;font-size:3.4rem;line-height:1;color:var(--pink);font-weight:500}
+  .dom h3{font-family:Fraunces,serif;font-size:1.7rem;font-weight:600;margin-bottom:6px}
+  .dom .roles{color:var(--ink-2);font-size:1rem}
+  .dom .roles span{color:var(--pink);margin:0 8px}
+  .dom .thumbs{display:flex}
+  .dom .thumbs img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:4px solid var(--bg);margin-left:-18px;transition:transform .25s}
+  .dom:hover .thumbs img{transform:translateY(-4px)}
+  .dom:hover .thumbs img:nth-child(2){transition-delay:.05s}
+
+  /* Guarantee */
+  .guarantee{background:var(--pink-50);padding:100px 0;overflow:hidden}
+  .guarantee .wrap{display:grid;grid-template-columns:auto 1fr;gap:70px;align-items:center}
+  .big12{font-family:Fraunces,serif;font-weight:600;font-size:clamp(9rem,20vw,16rem);line-height:.8;color:var(--pink);letter-spacing:-.05em;position:relative}
+  .big12 small{display:block;font-family:Inter,sans-serif;font-size:1rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);font-weight:600;margin-top:26px}
+  .guarantee h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:16px}
+  .guarantee p{color:var(--ink-2);font-size:1.06rem;margin-bottom:26px;max-width:560px}
+  .where{display:flex;gap:14px;flex-wrap:wrap}
+  .where div{background:#fff;border-radius:16px;padding:16px 20px;display:flex;align-items:center;gap:12px;font-weight:600;box-shadow:0 1px 2px rgba(30,35,64,.05)}
+  .where svg{width:28px;height:20px;border-radius:3px;flex:none}
+  .where .globe{width:22px;height:22px;color:var(--pink-600);border-radius:0}
+
+  /* Values typographic */
+  .values-t{padding:110px 0;text-align:center;background:#fff}
+  .values-t .eyebrow{margin-bottom:30px}
+  .vrow{display:flex;justify-content:center;align-items:center;gap:34px;flex-wrap:wrap}
+  .vrow b{font-family:Fraunces,serif;font-weight:500;font-style:italic;font-size:clamp(2rem,4.4vw,3.6rem);letter-spacing:-.02em;color:var(--ink)}
+  .vrow i{width:12px;height:12px;border-radius:50%;background:var(--pink);display:inline-block}
+  .values-t p{color:var(--ink-2);max-width:620px;margin:30px auto 0;font-size:1.06rem}
+
+  /* FAQ */
+  .faq{padding:110px 0}
+  .faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+  .faq h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:14px}
+  .faq .side p{color:var(--ink-2);margin-bottom:24px}
+  .faq .side{position:sticky;top:120px}
+  .qa{border-bottom:1px solid var(--line)}
+  .qa:first-child{border-top:1px solid var(--line)}
+  .qa summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:48px 1fr 32px;align-items:center;gap:12px;padding:26px 0;font-weight:600;font-size:1.1rem}
+  .qa summary::-webkit-details-marker{display:none}
+  .qa .qn{font-family:Fraunces,serif;color:var(--pink);font-size:1.2rem;font-weight:500}
+  .qa .pm{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .25s,background .25s,color .25s}
+  .qa .pm svg{width:16px;height:16px}
+  .qa[open] .pm{transform:rotate(45deg);background:var(--pink);color:#fff;border-color:var(--pink)}
+  .qa .ans{padding:0 44px 28px 60px;color:var(--ink-2)}
+
+  /* Simple CTA */
+  .end-cta{padding:0 0 110px;text-align:center}
+  .end-cta h2{font-size:clamp(2.2rem,4.6vw,3.6rem);margin-bottom:14px}
+  .end-cta h2 em{font-style:italic;color:var(--pink);font-weight:500}
+  .end-cta p{color:var(--ink-2);font-size:1.08rem;margin-bottom:30px}
+  .end-cta .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+  @media (max-width:980px){
+    .two-col,.faq .wrap,.guarantee .wrap{grid-template-columns:1fr}
+    .faq .side{position:static}
+    .guarantee .wrap{gap:30px}
+    .dom{grid-template-columns:70px 1fr}
+    .dom .thumbs{grid-column:2}
+    .dom .n{font-size:2.6rem}
+    .dom-head{flex-direction:column;align-items:flex-start}
+  }
+  @media (max-width:640px){
+    .ab-hero{padding:64px 0 150px}
+    .pano{margin-top:-110px}
+    .pano img{aspect-ratio:16/10}
+    .pano figcaption{flex-direction:column;gap:4px}
+    .dom{grid-template-columns:1fr;gap:12px}
+    .dom .thumbs{grid-column:auto;margin-left:18px}
+    .qa .ans{padding:0 0 24px 60px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">
+      <a href="tel:+212665378868">+212 665-378868</a>
+      <a href="mailto:contact@mgexpert.ma">contact@mgexpert.ma</a>
+    </div>
+    <div class="tb-right">Lun–Ven 9h–17h · Sam 10h–18h</div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a href="index.html" class="logo"><img src="https://www.mgexpert.ma/wp-content/uploads/2025/01/logo-3.png" alt="MG Expert Service"></a>
+    <nav class="main" id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html" class="active">À propos</a>
+      <a href="services.html">Services</a>
+      <a href="https://www.mgexpert.ma/nouvelles/">Nouvelles</a>
+      <a href="https://www.mgexpert.ma/coursier-2/">Contact</a>
+    </nav>
+    <div class="hdr-cta">
+      <a href="tel:+212665378868" class="btn btn-ghost">Appeler</a>
+      <a href="index.html#consultation" class="btn btn-primary">Consultation gratuite</a>
+      <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="ab-hero">
+    <div class="wrap">
+      <span class="eyebrow">À propos de MG Expert Service</span>
+      <h1>L'excellence au service de <em>votre quotidien</em></h1>
+      <p>Votre partenaire de confiance pour le recrutement et le placement de personnel de maison qualifié, au Maroc comme à l'international.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="pano">
+      <img src="images/equipe.jpg" alt="L'équipe internationale MG Expert Service">
+      <figcaption><span>L'équipe MG Expert Service</span><span>Casablanca · Maroc &amp; international</span></figcaption>
+    </figure>
+  </div>
+
+  <section class="statement">
+    <div class="wrap">
+      <span class="eyebrow">Notre engagement</span>
+      <blockquote>Nous comprenons l'importance de confier votre foyer et vos proches à des <em>personnes de confiance</em>.</blockquote>
+      <div class="two-col">
+        <p>C'est pourquoi nous appliquons un processus de sélection rigoureux, garantissant des candidats qualifiés, fiables et adaptés à vos exigences spécifiques.</p>
+        <p>Nous sélectionnons avec soin des professionnels compétents et expérimentés pour répondre à tous vos besoins, de l'entretien de la maison à la garde des enfants.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="domains">
+    <div class="wrap">
+      <div class="dom-head">
+        <h2>Nos domaines d'expertise</h2>
+        <p>Trois grands domaines pour couvrir tous les besoins de votre foyer.</p>
+      </div>
+      <div class="dom">
+        <div class="n">01</div>
+        <div><h3>Entretien et gestion du foyer</h3><div class="roles">Femme de ménage<span>·</span>Gouvernante<span>·</span>Cuisinier(ère)</div></div>
+        <div class="thumbs"><img loading="lazy" src="images/femme-de-menage.jpg" alt=""><img loading="lazy" src="images/gouvernante.jpg" alt=""><img loading="lazy" src="images/cuisiniere.jpg" alt=""></div>
+      </div>
+      <div class="dom">
+        <div class="n">02</div>
+        <div><h3>Prise en charge des enfants</h3><div class="roles">Nounou<span>·</span>Baby-sitter</div></div>
+        <div class="thumbs"><img loading="lazy" src="images/nounou.jpg" alt=""><img loading="lazy" src="images/baby-sitter.jpg" alt=""></div>
+      </div>
+      <div class="dom">
+        <div class="n">03</div>
+        <div><h3>Accompagnement et assistance</h3><div class="roles">Chauffeur<span>·</span>Auxiliaire de vie</div></div>
+        <div class="thumbs"><img loading="lazy" src="images/chauffeur.jpg" alt=""><img loading="lazy" src="images/garde-malade.jpg" alt=""></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="guarantee">
+    <div class="wrap">
+      <div class="big12">12<small>mois de garantie</small></div>
+      <div>
+        <span class="eyebrow">Un service étendu et flexible</span>
+        <h2>Où que vous soyez, l'esprit tranquille</h2>
+        <p>Que vous soyez au Maroc ou à l'international, nous trouvons le personnel idéal, où que vous soyez. Nous offrons une garantie de remplacement allant jusqu'à 12 mois, pour votre tranquillité et votre satisfaction sur le long terme.</p>
+        <div class="where">
+          <div><svg viewBox="0 0 900 600" aria-hidden="true"><rect width="900" height="600" fill="#C1272D"/><path d="M450 150 538.17 421.35 307.34 253.65H592.66L361.83 421.35Z" fill="none" stroke="#006233" stroke-width="30"/></svg>Au Maroc</div>
+          <div><svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg>À l'international</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="values-t">
+    <div class="wrap">
+      <span class="eyebrow">Ce qui nous guide</span>
+      <div class="vrow"><b>Professionnalisme</b><i></i><b>Discrétion</b><i></i><b>Excellence</b></div>
+      <p>Faites confiance à MG Expert Service pour une expérience de recrutement sur mesure, alliant professionnalisme, discrétion et excellence.</p>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <div class="side">
+        <span class="eyebrow">FAQ</span>
+        <h2>Des questions ?</h2>
+        <p>Les réponses aux questions que l'on nous pose le plus souvent. Une autre question ? Écrivez-nous, nous répondons 7j/7.</p>
+        <a href="https://api.whatsapp.com/send?phone=212665378868" class="btn btn-ghost" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="#25D366"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
+          Poser une question
+        </a>
+      </div>
+      <div class="qas">
+        <details class="qa" open>
+          <summary><span class="qn">01</span>Quels sont les critères de sélection du personnel ?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="ans">Nous appliquons un processus de recrutement strict qui inclut la vérification des références, des entretiens approfondis et des tests de compétences selon le poste. Nous nous assurons que chaque candidat possède l'expérience, le savoir-faire et les qualités humaines nécessaires pour offrir un service fiable et professionnel.</div>
+        </details>
+        <details class="qa">
+          <summary><span class="qn">02</span>Puis-je choisir le profil du personnel qui me sera proposé ?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="ans">Oui ! Après avoir défini vos besoins, nous vous présentons plusieurs profils soigneusement sélectionnés. Vous avez la possibilité d'échanger avec eux avant de faire votre choix final.</div>
+        </details>
+        <details class="qa">
+          <summary><span class="qn">03</span>Puis-je recruter du personnel pour une mission ponctuelle ?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="ans">Bien sûr ! Nous proposons à la fois des services ponctuels et réguliers, que ce soit pour quelques heures, quelques jours ou un engagement à long terme.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="end-cta">
+    <div class="wrap">
+      <h2>Trouvons ensemble <em>la perle rare</em></h2>
+      <p>Contactez-nous dès aujourd'hui pour une consultation gratuite.</p>
+      <div class="btns">
+        <a href="index.html#consultation" class="btn btn-primary">Consultation gratuite</a>
+        <a href="tel:+212665378868" class="btn btn-ghost">+212 665-378868</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <div class="ft-logo"><img src="https://www.mgexpert.ma/wp-content/uploads/2025/01/logo-3.png" alt="MG Expert Service"></div>
+        <p>Spécialistes du recrutement fiable de personnel de maison, avec garantie 12 mois et service client 7j/7, alliant sécurité et satisfaction.</p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="https://www.mgexpert.ma/nouvelles/">Nouvelles</a></li>
+          <li><a href="https://www.mgexpert.ma/coursier-2/">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <ul>
+          <li>Lun – Ven : 9h00 – 17h00</li>
+          <li>Samedi : 10h00 – 18h00</li>
+          <li>Dimanche : fermé</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>55 Bd Zerktouni, 1er étage, appt 3<br>Casablanca</li>
+          <li><a href="tel:+212665378868">+212 665-378868</a></li>
+          <li><a href="mailto:contact@mgexpert.ma">contact@mgexpert.ma</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2025 MG Expert Service. Tous droits réservés.</span>
+      <span>Casablanca, Maroc</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://api.whatsapp.com/send?phone=212665378868" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
+</a>
+
+</body>
+</html>
