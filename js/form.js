@@ -3,7 +3,7 @@
    The key is public by design: it can only send to that inbox.
    If the key is empty or sending fails, the request opens in WhatsApp instead. */
 window.MG_FORM = (function(){
-  var KEY = 'd6267a9c-ce9a-42af-a4b6-81f7de5672d6';           // Web3Forms access key
+  var KEY = '';           // Web3Forms access key
   var WA = '212665378868';
 
   function wa(text){
