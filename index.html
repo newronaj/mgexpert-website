@@ -82,19 +82,35 @@
   .h-flags{font-size:.88rem;font-weight:600;color:var(--blue)!important;letter-spacing:.02em}
 
   /* Reviews: big rotating quote */
-  .h-rev{background:#fff;color:var(--ink);padding:64px 0;position:relative;overflow:hidden}
-  .h-rev-px{position:absolute;inset:0;width:100%;height:100%;display:block}
-  .h-rev .wrap{display:grid;grid-template-columns:220px 1fr;gap:56px;align-items:center;position:relative}
-  .h-score b{font-family:Fraunces,serif;font-size:5rem;line-height:1;display:block;color:var(--ink)}
-  .h-score span{font-size:.9rem;color:var(--ink-2)}
-  .q-nav{display:flex;align-items:center;gap:14px;margin-top:22px;font-size:.9rem}
-  .q-nav button{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(30,35,64,.3);background:rgba(255,255,255,.55);color:var(--ink);font-size:1.1rem;cursor:pointer;transition:background .2s,color .2s}
-  .q-nav button:hover{background:var(--ink);border-color:var(--ink);color:#fff}
-  .quotes{display:grid}
-  .q{grid-area:1/1;opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s;pointer-events:none}
-  .q.on{opacity:1;transform:none;pointer-events:auto}
-  .q blockquote{font-family:Fraunces,serif;font-size:clamp(1.15rem,1.9vw,1.6rem);line-height:1.4;font-weight:500;margin-bottom:16px;max-width:760px}
-  .q figcaption{font-size:.95rem;color:var(--ink-2)}
+  .h-rev{padding:76px 0 72px;background:#fff}
+  .rv-head{text-align:center;max-width:620px;margin:0 auto 40px}
+  .rv-head i{display:block;width:18px;height:18px;margin:0 auto 18px;background:var(--pink);clip-path:var(--star8)}
+  .rv-head h2{margin-bottom:10px}
+  .rv-head p{color:var(--ink-2)}
+  .rv-head p b{color:var(--ink)}
+  .h-rev .track{grid-auto-columns:calc((100% - 60px)/4);padding:14px 0 44px;margin:-14px 0 -20px}
+  .rc{position:relative;border-radius:14px;padding:26px 24px 24px;min-height:300px;display:flex;flex-direction:column;gap:16px;overflow:hidden;transition:transform .25s}
+  .rc:hover{transform:translateY(-4px)}
+  .rc blockquote{font-size:.97rem;line-height:1.6;flex:1}
+  .rc-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .rc-q{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--pink);color:#fff;font:700 1.7rem/1 Fraunces,serif;padding-top:10px}
+  .rc-rate{background:#FFE7A3;color:#5A4300;border-radius:999px;padding:5px 12px;font-weight:600;font-size:.85rem}
+  .rc-who{display:flex;align-items:center;gap:12px}
+  .rc-who b{display:block;font-weight:600;font-size:.95rem}
+  .rc-who small{font-size:.82rem;opacity:.75}
+  .rc-av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;flex:none;font-size:1rem}
+  .rc-stars{color:#F2B01E;letter-spacing:2px;font-size:.9rem}
+  /* card styles */
+  .rc.cream{background:#FFF3D6;box-shadow:0 12px 30px rgba(120,90,20,.10)}
+  .rc.cream .rc-av{width:64px;height:76px;border-radius:999px 999px 10px 10px;font-size:1.3rem}
+  .rc.white{background:#fff;box-shadow:0 14px 34px rgba(30,35,64,.10);border:1px solid var(--line)}
+  .rc.photo{color:#fff;background:#222 center/cover no-repeat;box-shadow:0 14px 34px rgba(30,35,64,.18)}
+  .rc.photo::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,30,.45) 0%,rgba(20,16,30,.72) 35%,rgba(20,16,30,.9) 100%)}
+  .rc.photo > *{position:relative}
+  .rc.pink{background:var(--pink);color:#fff;box-shadow:0 16px 36px rgba(232,85,154,.35)}
+  .rc.pink .rc-q{background:#fff;color:var(--pink)}
+  .rc.pink .rc-av{background:#fff !important;color:var(--pink)}
+  .rv-nav{display:flex;justify-content:center;margin-top:8px}
 
   /* Consultation with mixed shapes */
   .h-consult{padding:110px 0}
@@ -109,9 +125,8 @@
 
 
   @media (max-width:980px){
-    .h-hero .wrap,.sl-grid,.h-consult .wrap,.h-rev .wrap{grid-template-columns:1fr}
-    .h-rev{padding:48px 0}
-    .h-rev .wrap{gap:24px}
+    .h-hero .wrap,.sl-grid,.h-consult .wrap{grid-template-columns:1fr}
+    .h-rev .track{grid-auto-columns:calc((100% - 20px)/2)}
     .h-media{margin-top:20px}
     .h-circle{left:-10px;width:120px;height:120px}
     .h-star{right:-6px}
@@ -130,6 +145,7 @@
     .h-star{width:104px;height:104px}
     .h-star b{font-size:1.7rem}
   }
+  @media (max-width:640px){ .h-rev{padding:64px 0 70px} .h-rev .track{grid-auto-columns:84%} }
 </style>
 
 </head>
@@ -165,7 +181,7 @@
   </div>
 </header>
 
-<main class="home">
+<main class="home" style="--star8:polygon(50.0% 0.0%,64.6% 14.7%,85.4% 14.6%,85.3% 35.4%,100.0% 50.0%,85.3% 64.6%,85.4% 85.4%,64.6% 85.3%,50.0% 100.0%,35.4% 85.3%,14.6% 85.4%,14.7% 64.6%,0.0% 50.0%,14.7% 35.4%,14.6% 14.6%,35.4% 14.7%)">
   <!-- HERO -->
   <section class="h-hero">
     <div class="wrap">
@@ -260,19 +276,44 @@
 
   <!-- REVIEWS: rotating big quote -->
   <section class="h-rev">
-    <canvas class="h-rev-px" aria-hidden="true"></canvas>
     <div class="wrap">
-      <div class="h-rev-side">
-        <div class="h-score"><b>4,8</b><span>★★★★★<br>Avis Google</span></div>
-        <div class="q-nav"><button type="button" aria-label="Avis précédent" data-q="-1">←</button><span id="qCount">1 / 6</span><button type="button" aria-label="Avis suivant" data-q="1">→</button></div>
+      <div class="rv-head">
+        <i aria-hidden="true"></i>
+        <h2>Ce que disent nos clients</h2>
+        <p>Note moyenne de <b>4,8 ★</b> sur Google</p>
       </div>
-      <div class="quotes" id="quotes">
-          <figure class="q on"><blockquote>Depuis le début, lorsque j'ai pris contact avec MG Service, ils ont rendu le processus très facile pour me fournir une nourrice. Elle était tellement gentille et adorable. Je vais certainement utiliser ce service à nouveau.</blockquote><figcaption><b>Sham</b> · Avis Google ★★★★★</figcaption></figure>
-          <figure class="q"><blockquote>Je recommande vivement MG Service ! L'équipe était digne de confiance et efficace, rendant tout beaucoup plus facile. Une expérience fluide et professionnelle de bout en bout.</blockquote><figcaption><b>Muazzem Helal</b> · Avis Google ★★★★★</figcaption></figure>
-          <figure class="q"><blockquote>Parfait ! La personne que nous avons reçue était très compétente et a bien respecté toutes nos attentes. Merci pour le service.</blockquote><figcaption><b>Aicha Mouzal</b> · Avis Google ★★★★★</figcaption></figure>
-          <figure class="q"><blockquote>Très professionnels, courtois et toujours à l'heure. J'adore leur service ! Je les recommande à tous ceux qui recherchent un service fiable et de qualité.</blockquote><figcaption><b>Snake Snake</b> · Avis Google ★★★★★</figcaption></figure>
-          <figure class="q"><blockquote>Bon service. L'équipe était sympa et le travail bien fait. Un petit retard au début, mais ils m'ont tenu informé, ce que j'ai apprécié.</blockquote><figcaption><b>Safae Daroui</b> · Avis Google ★★★★★</figcaption></figure>
-          <figure class="q"><blockquote>Excellent service.</blockquote><figcaption><b>Hanane Mog</b> · Avis Google ★★★★★</figcaption></figure>
+      <div class="carousel">
+        <div class="track">
+        <figure class="rc cream">
+          <div class="rc-who"><span class="rc-av" style="background:#1878B8">S</span><div><b>Sham</b><small>Avis Google</small><div class="rc-stars" aria-label="5 étoiles sur 5">★★★★★</div></div></div>
+          <blockquote>Depuis le début, lorsque j'ai pris contact avec MG Service, ils ont rendu le processus très facile pour me fournir une nourrice. Elle était tellement gentille et adorable. Je vais certainement utiliser ce service à nouveau.</blockquote>
+        </figure>
+        <figure class="rc white">
+          <span class="rc-q" aria-hidden="true">“</span>
+          <blockquote>Je recommande vivement MG Service ! L'équipe était digne de confiance et efficace, rendant tout beaucoup plus facile. Une expérience fluide et professionnelle de bout en bout.</blockquote>
+          <div class="rc-who"><span class="rc-av" style="background:#E8559A">MH</span><div><b>Muazzem Helal</b><small>Avis Google</small></div></div>
+        </figure>
+        <figure class="rc photo" style="background-image:url(images/gouvernante.jpg)">
+          <div class="rc-top"><span class="rc-q" aria-hidden="true">“</span><span class="rc-rate">5,0 ★</span></div>
+          <blockquote>Parfait ! La personne que nous avons reçue était très compétente et a bien respecté toutes nos attentes. Merci pour le service.</blockquote>
+          <div class="rc-who"><span class="rc-av" style="background:#2AA7B4">AM</span><div><b>Aicha Mouzal</b><small>Avis Google</small></div></div>
+        </figure>
+        <figure class="rc pink">
+          <div class="rc-top"><span class="rc-q" aria-hidden="true">“</span><span class="rc-rate">5,0 ★</span></div>
+          <blockquote>Très professionnels, courtois et toujours à l'heure. J'adore leur service ! Je les recommande à tous ceux qui recherchent un service fiable et de qualité.</blockquote>
+          <div class="rc-who"><span class="rc-av" style="background:#E8559A">SS</span><div><b>Snake Snake</b><small>Avis Google</small></div></div>
+        </figure>
+        <figure class="rc white">
+          <span class="rc-q" aria-hidden="true">“</span>
+          <blockquote>Bon service. L'équipe était sympa et le travail bien fait. Un petit retard au début, mais ils m'ont tenu informé, ce que j'ai apprécié.</blockquote>
+          <div class="rc-who"><span class="rc-av" style="background:#7B5CC4">SD</span><div><b>Safae Daroui</b><small>Avis Google</small></div></div>
+        </figure>
+        <figure class="rc cream">
+          <div class="rc-who"><span class="rc-av" style="background:#1878B8">HM</span><div><b>Hanane Mog</b><small>Avis Google</small><div class="rc-stars" aria-label="5 étoiles sur 5">★★★★★</div></div></div>
+          <blockquote>Excellent service.</blockquote>
+        </figure>
+        </div>
+        <div class="car-nav rv-nav"><button type="button" aria-label="Avis précédents" data-dir="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" aria-label="Avis suivants" data-dir="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button></div>
       </div>
     </div>
   </section>
@@ -452,52 +493,6 @@
     const show=a=>{links.forEach(x=>x.classList.toggle('on',x===a)); if(img.getAttribute('src')!==a.dataset.img){img.style.opacity=0; setTimeout(()=>{img.src=a.dataset.img; img.alt=a.dataset.alt; img.style.opacity=1},150);}};
     links.forEach(a=>{a.addEventListener('mouseenter',()=>show(a)); a.addEventListener('focus',()=>show(a));});
     links[0].classList.add('on');
-  })();
-  // Reviews: rotating quote
-  (function(){
-    const qs=[...document.querySelectorAll('#quotes .q')], count=document.getElementById('qCount'); if(!qs.length) return;
-    let i=0,t;
-    const go=k=>{qs[i].classList.remove('on'); i=(k+qs.length)%qs.length; qs[i].classList.add('on'); count.textContent=(i+1)+' / '+qs.length;};
-    const restart=()=>{clearInterval(t); t=setInterval(()=>go(i+1),7000);};
-    document.querySelectorAll('.q-nav button').forEach(b=>b.onclick=()=>{go(i+ +b.dataset.q); restart();});
-    restart();
-  })();
-  // Reviews: animated pixel-grid background ("blocky": 95px blocks, 14 levels)
-  (function(){
-    const cv=document.querySelector('.h-rev-px'); if(!cv) return;
-    const sec=cv.parentElement, ctx=cv.getContext('2d');
-    const STOPS=['#ffffff','#feb3fe','#fb78d4','#ffffff'], LEVELS=14, BLOCK=95, SPEED=1.42;
-    const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
-    const stops=STOPS.map(hex);
-    const PAL=[...Array(LEVELS)].map((_,k)=>{ // 14 flat colours along the stops
-      const t=k/(LEVELS-1)*(stops.length-1), i=Math.min(Math.floor(t),stops.length-2), f=t-i;
-      return 'rgb('+stops[i].map((c,j)=>Math.round(c+(stops[i+1][j]-c)*f)).join(',')+')';});
-    const hash=(x,y,z)=>{let h=x*374761393+y*668265263+z*2147483647; h=(h^(h>>>13))*1274126177; return ((h^(h>>>16))>>>0)/4294967295;};
-    const sm=t=>t*t*(3-2*t);
-    const noise=(x,y,z)=>{const X=Math.floor(x),Y=Math.floor(y),Z=Math.floor(z),u=sm(x-X),v=sm(y-Y),w=sm(z-Z);
-      const L=(a,b,t)=>a+(b-a)*t, c=(i,j,k)=>hash(X+i,Y+j,Z+k);
-      return L(L(L(c(0,0,0),c(1,0,0),u),L(c(0,1,0),c(1,1,0),u),v),L(L(c(0,0,1),c(1,0,1),u),L(c(0,1,1),c(1,1,1),u),v),w);};
-    let cols,rows,w,h,last='';
-    const size=()=>{w=sec.clientWidth;h=sec.clientHeight;const dpr=Math.min(devicePixelRatio||1,2);
-      cv.width=w*dpr;cv.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
-      cols=Math.ceil(w/BLOCK);rows=Math.ceil(h/BLOCK);last='';};
-    const draw=t=>{
-      const z=t*.00012*SPEED; let key='', out=[];
-      for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){
-        const g=x/Math.max(cols-1,1);                       // drift light -> pink -> light across the band
-        let v=.55*noise(x*.42+z*.6,y*.42,z)+.25*noise(x*.9,y*.9+z,z*1.7)+.35*Math.sin(g*Math.PI)-.08;
-        const k=Math.max(0,Math.min(LEVELS-1,Math.floor(v*LEVELS)));
-        out.push(k); key+=k+',';
-      }
-      if(key===last) return; last=key;
-      out.forEach((k,i)=>{ctx.fillStyle=PAL[k];ctx.fillRect((i%cols)*BLOCK,Math.floor(i/cols)*BLOCK,BLOCK,BLOCK);});
-    };
-    size(); draw(0);
-    new ResizeObserver(()=>{size();draw(performance.now());}).observe(sec);
-    if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    let vis=false; new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(sec);
-    const loop=t=>{ if(vis) draw(t); requestAnimationFrame(loop); };
-    requestAnimationFrame(loop);
   })();
 </script>
 <script src="js/anim.js" defer></script>
