@@ -380,8 +380,10 @@
     chips.forEach(x=>x.classList.toggle('on',x===c));
     const f=c.dataset.f;
     rows.forEach(r=>r.classList.toggle('hide',f!=='all'&&!r.dataset.cat.split(' ').includes(f)));
+    if(window.mgReplay) mgReplay([...rows].filter(r=>!r.classList.contains('hide')).slice(0,3));
     document.querySelector('.svc-list').scrollIntoView({behavior:'smooth'});
   }));
 </script>
+<script src="js/anim.js" defer></script>
 </body>
 </html>

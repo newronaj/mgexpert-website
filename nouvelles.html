@@ -15,7 +15,10 @@
   .mast .kicker{display:flex;justify-content:center;align-items:center;gap:14px;color:var(--muted);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin-bottom:14px}
   .mast .kicker::before,.mast .kicker::after{content:"";width:40px;height:1px;background:var(--line)}
   .mast h1{font-size:clamp(3rem,8vw,6.2rem);font-weight:500;letter-spacing:-.04em;line-height:1}
-  .mast h1 em{color:var(--pink);font-style:italic}
+  .mast h1 em{color:var(--pink);font-style:italic;display:inline-block;transform-origin:50% 80%;animation:dot 1s .9s cubic-bezier(.3,1.6,.5,1) both}
+  @keyframes dot{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+  .tab{position:relative}
+  @media (prefers-reduced-motion:reduce){.mast h1 em{animation:none}}
   .mast p{color:var(--ink-2);font-size:1.08rem;max-width:560px;margin:18px auto 30px}
   .tabs{display:inline-flex;gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px;flex-wrap:wrap;justify-content:center}
   .tab{border:0;background:transparent;font:inherit;font-size:.9rem;font-weight:500;color:var(--ink-2);padding:9px 18px;border-radius:999px;cursor:pointer;transition:all .2s}
@@ -233,7 +236,9 @@
   tabs.forEach(t=>t.addEventListener('click',()=>{
     tabs.forEach(x=>x.classList.toggle('on',x===t));
     posts.forEach(p=>p.classList.toggle('hide',t.dataset.f!=='all'&&p.dataset.c!==t.dataset.f));
+    if(window.mgReplay) mgReplay([...posts].filter(p=>!p.classList.contains('hide')));
   }));
 </script>
+<script src="js/anim.js" defer></script>
 </body>
 </html>
