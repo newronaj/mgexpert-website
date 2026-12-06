@@ -284,3 +284,14 @@
   html.translated-rtl .topbar a[href^="tel:"],html.translated-rtl .ft-btn[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
   .topbar a,.topbar .tb-right{white-space:nowrap}
   @media (max-width:1100px){html.translated-rtl .topbar .tb-right{display:none}}
+
+/* Form sending (js/form.js) */
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
+.form-card,.ct-form{position:relative}
+.form-done{position:absolute;inset:0;z-index:2;background:#fff;border-radius:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px;gap:12px;animation:fd-in .4s ease}
+.form-done[hidden]{display:none}
+.form-done .fd-star{width:64px;height:64px;clip-path:var(--star8);background:var(--pink);margin-bottom:6px;animation:mg-spin 20s linear infinite}
+.form-done h3{font-family:Fraunces,serif;font-weight:500;font-size:1.6rem;margin:0}
+.form-done p{color:var(--ink-2);max-width:340px;margin:0 0 6px}
+.form-done .btn{width:auto}
+@keyframes fd-in{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}

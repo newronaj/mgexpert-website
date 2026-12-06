@@ -507,8 +507,15 @@
           <label for="f-msg">Message</label>
           <textarea id="f-msg" placeholder="Horaires, logement ou non, langues, nombre d'enfants…"></textarea>
         </div>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn btn-primary" type="submit">Envoyer ma demande</button>
         <p class="form-note">Réponse sous 24h · Sans engagement</p>
+        <div class="form-done" role="status" hidden>
+          <span class="fd-star"></span>
+          <h3>Demande envoyée ✓</h3>
+          <p>Merci ! Nous vous rappelons très vite. Pour une réponse immédiate, écrivez-nous aussi sur WhatsApp.</p>
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=212665378868" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
       </form>
     </div>
   </section>
@@ -618,12 +625,14 @@
     });
   });
 
-  // Sans backend : la demande est envoyée sur WhatsApp, pré-remplie.
+  // Envoi par email (Web3Forms, voir js/form.js) ; WhatsApp en secours.
   function sendForm(e){
     e.preventDefault();
-    const v = id => document.getElementById(id).value.trim();
-    const txt = `Bonjour MG Expert Service,%0A%0ANom : ${encodeURIComponent(v('f-name'))}%0ATéléphone : ${encodeURIComponent(v('f-tel'))}%0AEmail : ${encodeURIComponent(v('f-mail'))}%0AService : ${encodeURIComponent(v('f-svc'))}%0A%0A${encodeURIComponent(v('f-msg'))}`;
-    window.open('https://api.whatsapp.com/send?phone=212665378868&text=' + txt, '_blank');
+    const f = e.target, v = id => document.getElementById(id).value.trim();
+    MG_FORM.send(
+      {'Nom': v('f-name'), 'Téléphone': v('f-tel'), 'Email': v('f-mail'), 'Service': v('f-svc'), 'Message': v('f-msg')},
+      {subject: 'Consultation gratuite – ' + v('f-svc') + ' – ' + v('f-name'), replyto: v('f-mail'), form: f, button: f.querySelector('button[type=submit]')}
+    ).then(r => { if(r === 'ok'){ f.classList.add('is-done'); f.querySelector('.form-done').hidden = false; f.reset(); } });
     return false;
   }
 </script>
@@ -637,6 +646,7 @@
     links[0].classList.add('on');
   })();
 </script>
+<script src="js/form.js"></script>
 <script src="js/anim.js" defer></script>
 <script src="js/lang.js" defer></script>
 </body>
