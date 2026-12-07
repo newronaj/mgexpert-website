@@ -295,3 +295,8 @@
 .form-done p{color:var(--ink-2);max-width:340px;margin:0 0 6px}
 .form-done .btn{width:auto}
 @keyframes fd-in{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+
+/* SEO: label inside H1 keeps the eyebrow look */
+h1 .eyebrow,h1 .kicker{display:block;font-family:Inter,system-ui,sans-serif;font-style:normal;line-height:1.5}
+h1 .eyebrow{width:fit-content;margin-left:auto;margin-right:auto}
+.sv-hero h1 .eyebrow{margin-left:0}
