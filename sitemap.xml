@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.mgexpert.ma/</loc><lastmod>2026-12-06</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.mgexpert.ma/services.html</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.mgexpert.ma/a-propos.html</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.mgexpert.ma/contact.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.mgexpert.ma/nouvelles.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.mgexpert.ma/article-cuisinier-a-domicile.html</loc><lastmod>2026-12-06</lastmod><priority>0.5</priority></url>
-  <url><loc>https://www.mgexpert.ma/article-femme-de-menage.html</loc><lastmod>2026-12-06</lastmod><priority>0.5</priority></url>
-  <url><loc>https://www.mgexpert.ma/article-nounou-a-domicile.html</loc><lastmod>2026-12-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.mgexpert.ma/</loc><lastmod>2026-12-07</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.mgexpert.ma/services.html</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.mgexpert.ma/service/femme-de-menage/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.mgexpert.ma/service/nounou/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.mgexpert.ma/service/baby-sitter/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.mgexpert.ma/service/cuisiniere/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.mgexpert.ma/service/garde-malade/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.mgexpert.ma/service/nounou-bonne/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.mgexpert.ma/service/gouvernante/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.mgexpert.ma/service/grand-menage/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.mgexpert.ma/service/chauffeur/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.mgexpert.ma/a-propos.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.mgexpert.ma/contact.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.mgexpert.ma/nouvelles.html</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.mgexpert.ma/article-cuisinier-a-domicile.html</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.mgexpert.ma/article-femme-de-menage.html</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.mgexpert.ma/article-nounou-a-domicile.html</loc><lastmod>2026-12-07</lastmod><priority>0.5</priority></url>
 </urlset>
