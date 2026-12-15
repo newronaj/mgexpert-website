@@ -167,7 +167,7 @@ def chrome(src):
     def root(x):
         for a,b in [('href="./"','href="/"'),('href="./#','href="/#'),('src="images/','src="/images/'),
                     ('href="a-propos.html"','href="/a-propos.html"'),('href="services.html','href="/services.html'),
-                    ('href="nouvelles.html"','href="/nouvelles.html"'),('href="service/','href="/service/'),('href="contact.html"','href="/contact.html"')]:
+                    ('href="nouvelles.html"','href="/nouvelles.html"'),('href="service/','href="/service/'),('href="contact.html"','href="/contact.html"'),('href="personnel-de-maison/','href="/personnel-de-maison/')]:
             x = x.replace(a,b)
         return x
     return root(top), root(foot)
@@ -264,7 +264,7 @@ def page(sv, top, foot):
       <span class="eyebrow">Pourquoi MG Expert Service</span>
       <h2>Votre {esc(sv['short'].lower() if sv['short']!='Cuisinier(ère)' else 'cuisinier(ère)')} partout au Maroc, sans le casse-tête du recrutement</h2>
       <p>{esc(sv['why'])}</p>
-      <p class="sp-cities">Nous intervenons à <strong>Casablanca</strong>, <strong>Rabat</strong>, <strong>Tanger</strong>, <strong>Agadir</strong> et partout au Maroc.</p>
+      <p class="sp-cities">Nous intervenons à <a href="/personnel-de-maison/casablanca/">Casablanca</a>, <a href="/personnel-de-maison/rabat/">Rabat</a>, <a href="/personnel-de-maison/tanger/">Tanger</a>, <a href="/personnel-de-maison/agadir/">Agadir</a> et partout au Maroc.</p>
     </div>
   </section>
 

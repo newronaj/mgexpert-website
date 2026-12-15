@@ -1,0 +1,50 @@
+/* City pages (/personnel-de-maison/<city>/) — each city has its own accent (--city) */
+.city-page .sp-hero{background:linear-gradient(180deg,#fff 0%,var(--city-50) 100%)}
+.city-page .sp-hero h1 em{color:var(--city)}
+.city-page .sp-hero .eyebrow,.city-page .cy-top-sec .eyebrow{color:var(--city)}
+.city-page .sp-cat{background:var(--city);color:#fff}
+.city-page .sp-intro p:first-of-type::first-letter{font-family:Fraunces,serif;float:left;font-size:3.4em;line-height:.9;margin:.06em .12em 0 0;color:var(--city)}
+.cy-h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:22px}
+
+/* Neighbourhoods */
+.cy-areas{border-top:6px solid var(--city)}
+.cy-areas ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.cy-areas li{background:var(--city-50);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:.92rem;font-weight:500}
+.cy-areas p{color:var(--ink-2);font-size:.95rem}
+
+/* Most requested */
+.cy-top-sec{padding:0 0 100px}
+.cy-top{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cy-card{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.cy-card:hover{transform:translateY(-4px);box-shadow:0 24px 44px -28px rgba(30,35,64,.45)}
+.cy-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.cy-n{position:absolute;top:14px;left:14px;width:42px;height:42px;display:grid;place-items:center;background:var(--city);color:#fff;font-family:Fraunces,serif;font-weight:600;clip-path:var(--star8)}
+.cy-card h3{font-family:Fraunces,serif;font-size:1.35rem;margin:22px 24px 8px}
+.cy-card p{color:var(--ink-2);font-size:.97rem;margin:0 24px 18px;flex:1}
+.cy-card .link-arrow{align-self:flex-start;margin:0 24px 24px;border-color:var(--city)}
+.cy-all{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.cy-all p{font-weight:600}
+.cy-all ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.cy-all a{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:.92rem;color:var(--ink)}
+.cy-all a:hover{border-color:var(--city);color:var(--city)}
+
+/* Steps, guarantee band and FAQ pick up the city colour */
+.city-page .h-steps{background:var(--city-50)}
+.city-page .tl-star,.city-page .tl li:nth-child(2) .tl-star{background:var(--city)}
+.city-page .tl li:nth-child(2) .tl-star{filter:brightness(.85)}
+.city-page .tl::before{border-top-color:var(--city);opacity:.4}
+.city-page .g-star,.city-page .qcard .q span{background:var(--city)}
+
+/* Other cities */
+.cy-other-sec{padding:0 0 110px}
+.cy-other{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cy-other a{display:block;border-radius:22px;padding:28px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--c);transition:transform .3s}
+.cy-other a:hover{transform:translateY(-3px)}
+.cy-other span{display:block;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.cy-other b{font-family:Fraunces,serif;font-size:1.7rem;font-weight:600;color:var(--c)}
+
+@media (max-width:980px){.cy-top{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){
+  .cy-top,.cy-other{grid-template-columns:1fr}
+  .cy-top-sec,.cy-other-sec{padding-bottom:70px}
+}

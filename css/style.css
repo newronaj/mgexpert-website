@@ -170,7 +170,8 @@
   .ma-band h2{font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:8px}
   .ma-band p{color:#FBE3E4;font-size:1.05rem;max-width:560px}
   .ma-cities{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-  .ma-cities li{border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:5px 14px;font-size:.92rem;font-weight:600;color:#fff;background:rgba(255,255,255,.08)}
+  .ma-cities a{display:inline-block;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:5px 14px;font-size:.92rem;font-weight:600;color:#fff;background:rgba(255,255,255,.08);transition:background .2s}
+  .ma-cities a:hover{background:rgba(255,255,255,.2)}
   .ma-star{width:180px;height:180px;flex:none}
   .ma-star path{stroke:#00502A;stroke-width:12}
   @media (max-width:640px){.ma-band .wrap{flex-direction:column-reverse;text-align:center;gap:20px}.ma-star{width:120px;height:120px}.ma-cities{justify-content:center}}
@@ -230,6 +231,8 @@
   .ft-brand p{max-width:300px}
   .ft-place{display:inline-flex;align-items:center;gap:10px;margin-top:20px;color:#fff;font-size:.88rem}
   .ft-place svg{width:26px;height:auto;border-radius:3px}
+  .ft-cities{margin-top:12px;font-size:.88rem;color:#C9CCE0}
+  .ft-cities a{color:#fff;text-decoration:underline;text-underline-offset:3px}
   footer h4,footer .ft-h{margin-top:0;color:#fff;font-family:'Fraunces',serif;font-size:1.15rem;font-weight:500;margin-bottom:18px}
   footer ul{list-style:none;display:grid;gap:10px}
   footer a{transition:color .2s}

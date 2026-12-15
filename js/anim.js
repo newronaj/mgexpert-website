@@ -14,6 +14,7 @@
     '.h-consult .wrap > *',
     '.art-hero .wrap > *', '.art-img', '.art-body > *', '.side-card', '.more-head', '.more-card',
     '.sp-hero-txt > *', '.sp-hero-img', '.sp-intro p', '.sp-incl', '.inc li', '.sp-why > *', '.gband .wrap > *', '.oth a',
+    '.cy-areas', '.cy-card', '.cy-all', '.cy-other a',
     '.ft-top > *', 'footer .ft-grid > div'
   ].join(',');
 

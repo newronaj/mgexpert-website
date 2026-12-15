@@ -40,6 +40,7 @@
 .sp-why h2{font-size:clamp(1.8rem,3.2vw,2.5rem);margin-bottom:18px}
 .sp-why p{font-size:1.08rem;line-height:1.8;color:var(--ink-2)}
 .sp-why p.sp-cities{margin-top:14px;font-size:1rem;color:var(--ink)}
+.sp-cities a{font-weight:600;color:var(--pink-600);text-decoration:underline;text-underline-offset:3px}
 
 /* Steps (same look as the home page) */
 .h-steps{background:var(--blue-50);padding:100px 0}
