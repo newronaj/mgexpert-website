@@ -144,9 +144,13 @@ S = [
 OLD = {'concierge':'baby-sitter','coursier':'grand-menage','agent-de-securite':'chauffeur',
        'noubone':'nounou-bonne','servcie-gouvernante':'gouvernante'}
 
+CITIES = ['Casablanca','Rabat','Tanger','Agadir']
+
 GENERAL_FAQ = [  # ORIGINAL (services page)
  ("Quels sont les critères de sélection du personnel ?","Nous appliquons un processus de recrutement strict qui inclut la vérification des références, des entretiens approfondis et des tests de compétences selon le poste. Nous nous assurons que chaque candidat possède l'expérience, le savoir-faire et les qualités humaines nécessaires pour offrir un service fiable et professionnel."),
  ("Puis-je recruter du personnel pour une mission ponctuelle ?","Bien sûr ! Nous proposons à la fois des services ponctuels et réguliers, que ce soit pour quelques heures, quelques jours ou un engagement à long terme."),
+ # NEW (written by Claude, not from the original site)
+ ("Intervenez-vous en dehors de Casablanca ?","Oui. Notre agence est basée à Casablanca, et nous plaçons du personnel de maison partout au Maroc, notamment à Rabat, Tanger et Agadir."),
 ]
 
 def esc(t): return html.escape(t, quote=True)
@@ -183,7 +187,7 @@ def page(sv, top, foot):
        "description":sv['desc'],"url":url,"image":f"{SITE}/images/{sv['img']}",
        "provider":{"@type":"EmploymentAgency","@id":f"{SITE}/#business","name":"MG Expert Service","url":SITE+'/',
                    "telephone":"+212665378868","address":{"@type":"PostalAddress","streetAddress":"55 Bd Mohammed Zerktouni, 1er étage, appt 3","addressLocality":"Casablanca","postalCode":"20000","addressCountry":"MA"}},
-       "areaServed":[{"@type":"City","name":"Casablanca"},{"@type":"Country","name":"Maroc"}]},
+       "areaServed":[{"@type":"City","name":c} for c in CITIES]+[{"@type":"Country","name":"Maroc"}]},
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
         {"@type":"ListItem","position":1,"name":"Accueil","item":SITE+'/'},
         {"@type":"ListItem","position":2,"name":"Services","item":SITE+'/services.html'},
@@ -260,6 +264,7 @@ def page(sv, top, foot):
       <span class="eyebrow">Pourquoi MG Expert Service</span>
       <h2>Votre {esc(sv['short'].lower() if sv['short']!='Cuisinier(ère)' else 'cuisinier(ère)')} partout au Maroc, sans le casse-tête du recrutement</h2>
       <p>{esc(sv['why'])}</p>
+      <p class="sp-cities">Nous intervenons à <strong>Casablanca</strong>, <strong>Rabat</strong>, <strong>Tanger</strong>, <strong>Agadir</strong> et partout au Maroc.</p>
     </div>
   </section>
 

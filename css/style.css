@@ -169,9 +169,11 @@
   .ma-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:40px;min-height:240px;padding-top:36px;padding-bottom:36px}
   .ma-band h2{font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:8px}
   .ma-band p{color:#FBE3E4;font-size:1.05rem;max-width:560px}
+  .ma-cities{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .ma-cities li{border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:5px 14px;font-size:.92rem;font-weight:600;color:#fff;background:rgba(255,255,255,.08)}
   .ma-star{width:180px;height:180px;flex:none}
   .ma-star path{stroke:#00502A;stroke-width:12}
-  @media (max-width:640px){.ma-band .wrap{flex-direction:column-reverse;text-align:center;gap:20px}.ma-star{width:120px;height:120px}}
+  @media (max-width:640px){.ma-band .wrap{flex-direction:column-reverse;text-align:center;gap:20px}.ma-star{width:120px;height:120px}.ma-cities{justify-content:center}}
 
   .wa-float{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;color:#fff;box-shadow:0 10px 24px -6px rgba(37,211,102,.6);z-index:60;transition:transform .15s}
   .wa-float:hover{transform:scale(1.06)}
