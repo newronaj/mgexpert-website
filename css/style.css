@@ -270,7 +270,7 @@
   @media (max-width:640px){.mz-ring{opacity:.14!important}}
   /* Language switch */
   .lang{display:inline-flex;background:rgba(255,255,255,.08);border-radius:999px;padding:3px;gap:2px;flex:none}
-  .lang button{border:0;background:transparent;color:#C9CCE0;font:inherit;font-size:.78rem;font-weight:600;padding:3px 11px;border-radius:999px;cursor:pointer;line-height:1.4}
+  .lang button{border:0;background:transparent;color:#C9CCE0;font:inherit;font-size:.78rem;font-weight:600;padding:3px 9px;border-radius:999px;cursor:pointer;line-height:1.4}
   .lang button:hover{color:#fff}
   .lang button.on{background:var(--pink);color:#fff}
   .lang button[data-l="ar"]{font-family:"Noto Sans Arabic",Tahoma,sans-serif;font-size:.86rem}
@@ -288,7 +288,11 @@
   html.translated-rtl .topbar .wrap{direction:rtl}
   html.translated-rtl .topbar a[href^="tel:"],html.translated-rtl .ft-btn[href^="tel:"]{direction:ltr;unicode-bidi:isolate}
   .topbar a,.topbar .tb-right{white-space:nowrap}
-  @media (max-width:1100px){html.translated-rtl .topbar .tb-right{display:none}}
+  /* Translated opening hours are longer: let them shrink, and drop them when space runs out */
+  .topbar .tb-end{min-width:0}
+  .topbar .tb-right{min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .topbar .lang{flex:none}
+  @media (max-width:1100px){html.translated-rtl .topbar .tb-right,html.translated-ltr .topbar .tb-right{display:none}}
 
 /* Form sending (js/form.js) */
 .hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
