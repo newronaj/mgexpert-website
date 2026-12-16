@@ -1,11 +1,11 @@
   :root{
     --star8:polygon(50.0% 0.0%,64.6% 14.7%,85.4% 14.6%,85.3% 35.4%,100.0% 50.0%,85.3% 64.6%,85.4% 85.4%,64.6% 85.3%,50.0% 100.0%,35.4% 85.3%,14.6% 85.4%,14.7% 64.6%,0.0% 50.0%,14.7% 35.4%,14.6% 14.6%,35.4% 14.7%);
     --pink:#E8559A;
-    --pink-600:#D13F85;
+    --pink-600:#C13576;
     --pink-50:#FDF1F6;
     --ink:#1E2340;
     --ink-2:#4A5070;
-    --muted:#7A8099;
+    --muted:#646A82;
     --line:#ECE6EA;
     --bg:#FFFBF8;
     --white:#fff;
@@ -24,10 +24,11 @@
   .eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pink-600);margin-bottom:14px}
   .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:.97rem;transition:transform .15s,background .15s,box-shadow .15s;border:0;cursor:pointer;font-family:inherit}
   .btn:hover{transform:translateY(-1px)}
-  .btn-primary{background:var(--pink);color:#fff;box-shadow:0 8px 20px -8px rgba(232,85,154,.7)}
-  .btn-primary:hover{background:var(--pink-600)}
+  .btn-primary{background:var(--pink-600);color:#fff;box-shadow:0 8px 20px -8px rgba(232,85,154,.7)}
+  .btn-primary:hover{background:#A82C66}
   .btn-ghost{background:var(--white);color:var(--ink);border:1px solid var(--line)}
-  .btn-wa{background:#25D366;color:#fff}
+  .btn-wa{background:#15803D;color:#fff}
+  .btn-wa:hover{background:#11692F}
   .btn svg{width:18px;height:18px;flex:none}
 
   /* Top bar + header */
@@ -118,7 +119,7 @@
   .hero-slider .slide.on img{transform:scale(1)}
   .hero-slider .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(20,24,48,.75))}
   .hero-slider .cap{position:absolute;left:26px;right:26px;bottom:58px;color:#fff;z-index:2}
-  .hero-slider .cap small{display:inline-block;background:var(--pink);padding:4px 12px;border-radius:999px;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+  .hero-slider .cap small{display:inline-block;background:var(--pink-600);padding:4px 12px;border-radius:999px;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
   .hero-slider .cap b{display:block;font-family:Fraunces,serif;font-size:1.6rem;font-weight:600;line-height:1.2}
   .dots{position:absolute;left:26px;bottom:26px;display:flex;gap:8px;z-index:3}
   .dots button{width:28px;height:4px;border-radius:4px;border:0;background:rgba(255,255,255,.4);cursor:pointer;padding:0;transition:background .3s,width .3s}
@@ -221,8 +222,8 @@
   .ft-btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:600;transition:transform .2s,background .2s}
   .ft-btn svg{width:18px;height:18px}
   .ft-btn:hover{transform:translateY(-2px)}
-  .ft-btn.wa{background:#1FA855;color:#fff}
-  .ft-btn.wa:hover{background:#1a9149}
+  .ft-btn.wa{background:#15803D;color:#fff}
+  .ft-btn.wa:hover{background:#11692F}
   .ft-btn.tel{border:1.5px solid rgba(255,255,255,.25);color:#fff}
   .ft-btn.tel:hover{border-color:#fff}
   .ft-grid{display:grid;grid-template-columns:1.3fr .7fr 1.4fr 1.2fr;gap:44px;padding:56px 0 52px}
@@ -272,7 +273,7 @@
   .lang{display:inline-flex;background:rgba(255,255,255,.08);border-radius:999px;padding:3px;gap:2px;flex:none}
   .lang button{border:0;background:transparent;color:#C9CCE0;font:inherit;font-size:.78rem;font-weight:600;padding:3px 9px;border-radius:999px;cursor:pointer;line-height:1.4}
   .lang button:hover{color:#fff}
-  .lang button.on{background:var(--pink);color:#fff}
+  .lang button.on{background:var(--pink-600);color:#fff}
   .lang button[data-l="ar"]{font-family:"Noto Sans Arabic",Tahoma,sans-serif;font-size:.86rem}
   .topbar .tb-end{display:flex;align-items:center;gap:18px}
   /* Hide Google Translate's own bar and tooltips */
