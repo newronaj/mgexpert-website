@@ -25,7 +25,7 @@ S = [
   h1='Femme de ménage à Casablanca <em>et partout au Maroc</em>',
   why="Trouver une femme de ménage de confiance prend souvent du temps : bouche-à-oreille, essais, déceptions. MG Expert Service s'en charge pour vous. Lors d'une consultation gratuite, nous définissons ensemble la fréquence, les tâches, les horaires et le logement (logée ou non). Nous vérifions ensuite les références de chaque candidate et vous présentons des profils adaptés, en général sous 24h. Quelques heures par semaine ou à temps plein, vous rencontrez la personne avant de vous engager, et notre garantie de remplacement vous protège pendant 12 mois.",
   faq=[("En combien de temps pouvez-vous me proposer une femme de ménage ?","En général sous 24h après la consultation gratuite. Le délai dépend de vos critères : horaires, tâches, langue parlée, logement."),
-       ("La femme de ménage s'occupe-t-elle aussi du linge et du repassage ?","Oui. La gestion du linge (lavage, séchage, repassage) fait partie des tâches proposées. Précisez-le lors de la consultation pour que nous sélectionnions le bon profil.")]),
+       ("La femme de ménage s'occupe-t-elle aussi du linge et du repassage ?","Oui. La gestion du linge (lavage, séchage, repassage) fait partie des tâches proposées. Précisez-le lors de la consultation gratuite pour que nous sélectionnions le bon profil.")]),
  dict(slug='nounou', name='Nounou', short='Nounou', cat='Enfants',
   img='nounou.webp', hero='hero-nounou.webp', wa='je recherche une nounou.',
   alt='Nounou MG Expert Service jouant avec des enfants',
@@ -39,7 +39,7 @@ S = [
   h1='Nounou à domicile à Casablanca <em>et partout au Maroc</em>',
   why="Confier ses enfants est une décision importante. C'est pourquoi chaque nounou que nous présentons est passée par des entretiens approfondis et une vérification de ses références. Nous tenons compte de l'âge de vos enfants, de vos horaires, des langues parlées à la maison et de vos habitudes éducatives. Vous échangez avec plusieurs profils avant de choisir, la nounou bénéficie d'une période d'intégration dans votre foyer, et nous restons joignables 7j/7 avec une garantie de remplacement de 12 mois.",
   faq=[("Puis-je rencontrer la nounou avant de m'engager ?","Oui. Nous vous présentons plusieurs profils et vous pouvez échanger avec chacun avant de faire votre choix, puis la nounou bénéficie d'une période d'intégration."),
-       ("Proposez-vous des nounous qui parlent français ou anglais ?","Nos profils sont marocains, subsahariens et philippins. Indiquez les langues souhaitées lors de la consultation : nous vous présentons les profils qui correspondent.")]),
+       ("Proposez-vous des nounous qui parlent français ou anglais ?","Nos profils sont marocains, subsahariens et philippins. Indiquez les langues souhaitées lors de la consultation gratuite : nous vous présentons les profils qui correspondent.")]),
  dict(slug='baby-sitter', name='Baby-sitter', short='Baby-sitter', cat='Enfants',
   img='baby-sitter.webp', hero='baby-sitter.webp', wa='je recherche une baby-sitter.',
   alt='Baby-sitter MG Expert Service tenant un bébé dans ses bras',
@@ -66,7 +66,7 @@ S = [
   integ="Rencontrez le cuisinier sélectionné et bénéficiez d'une période d'intégration. Si le profil ne correspond pas pleinement à vos attentes, nous vous offrons la possibilité de le remplacer.",
   h1='Cuisinière à domicile à Casablanca <em>et partout au Maroc</em>',
   why="Cuisine marocaine traditionnelle, plats internationaux, repas pour les enfants ou régime particulier : chaque foyer a ses goûts. Lors de la consultation gratuite, nous notons vos habitudes, le nombre de repas et de personnes, et les cuisines que vous aimez. Nous vous présentons ensuite des cuisiniers et cuisinières dont l'expérience correspond, au quotidien ou pour vos réceptions.",
-  faq=[("Le cuisinier peut-il suivre un régime particulier ?","Oui : diététique, végétarien, halal ou autre. Précisez-le lors de la consultation et nous sélectionnons un profil habitué à ce type de cuisine."),
+  faq=[("Le cuisinier peut-il suivre un régime particulier ?","Oui : diététique, végétarien, halal ou autre. Précisez-le lors de la consultation gratuite et nous sélectionnons un profil habitué à ce type de cuisine."),
        ("Le cuisinier peut-il aussi faire les courses ?","Oui. La gestion des courses alimentaires et la sélection des produits font partie des services proposés.")]),
  dict(slug='garde-malade', name='Garde-malade', short='Garde-malade', cat='Assistance',
   img='garde-malade.webp', hero='hero-gardemalade.webp', wa='je recherche une garde-malade.',
@@ -80,7 +80,7 @@ S = [
   integ="Rencontrez l'accompagnant sélectionné et bénéficiez d'une période d'intégration. Si le profil ne correspond pas pleinement à vos attentes, nous vous offrons la possibilité de le remplacer.",
   h1='Garde-malade à domicile à Casablanca <em>et partout au Maroc</em>',
   why="Quand un parent vieillit, sort de l'hôpital ou perd en autonomie, il faut trouver vite une personne compétente et patiente. MG Expert Service vous aide à mettre en place cet accompagnement à domicile : présence de jour, de nuit ou les deux, aide aux gestes du quotidien et compagnie. Nous tenons compte de l'état de santé, des habitudes et du caractère de votre proche pour vous proposer le bon profil, avec une garantie de remplacement de 12 mois.",
-  faq=[("Proposez-vous une garde-malade de nuit ?","Oui. La veille et la surveillance de jour comme de nuit font partie de nos services. Indiquez les horaires souhaités lors de la consultation."),
+  faq=[("Proposez-vous une garde-malade de nuit ?","Oui. La veille et la surveillance de jour comme de nuit font partie de nos services. Indiquez les horaires souhaités lors de la consultation gratuite."),
        ("La garde-malade remplace-t-elle une infirmière ?","Non. La garde-malade accompagne votre proche au quotidien (repas, déplacements, présence, surveillance). Les actes médicaux restent du ressort des professionnels de santé.")]),
  dict(slug='nounou-bonne', name='Nounou-bonne', short='Nounou-bonne', cat='Enfants',
   img='nounou-bonne.webp', hero='nounou-bonne.webp', wa='je recherche une nounou-bonne.',
@@ -137,7 +137,7 @@ S = [
   h1='Chauffeur privé à Casablanca <em>et partout au Maroc</em>',
   why="Un chauffeur privé ponctuel et discret pour vos trajets du quotidien, les déplacements de vos enfants ou vos rendez-vous professionnels, en toute sécurité. Dans la circulation des grandes villes, c'est du temps et de la sérénité gagnés chaque jour. Nous vérifions l'expérience de conduite et les références de chaque candidat avant de vous le présenter.",
   faq=[("Le chauffeur peut-il conduire mes enfants à l'école ?","Oui. Les trajets de la famille (école, activités, courses) font partie des services proposés."),
-       ("Le chauffeur s'occupe-t-il de l'entretien du véhicule ?","Oui, il prend soin du véhicule qui lui est confié. Précisez vos attentes lors de la consultation.")]),
+       ("Le chauffeur s'occupe-t-il de l'entretien du véhicule ?","Oui, il prend soin du véhicule qui lui est confié. Précisez vos attentes lors de la consultation gratuite.")]),
 ]
 
 # Old WordPress addresses that should forward to the new pages
@@ -150,6 +150,7 @@ GENERAL_FAQ = [  # ORIGINAL (services page)
  ("Quels sont les critères de sélection du personnel ?","Nous appliquons un processus de recrutement strict qui inclut la vérification des références, des entretiens approfondis et des tests de compétences selon le poste. Nous nous assurons que chaque candidat possède l'expérience, le savoir-faire et les qualités humaines nécessaires pour offrir un service fiable et professionnel."),
  ("Puis-je recruter du personnel pour une mission ponctuelle ?","Bien sûr ! Nous proposons à la fois des services ponctuels et réguliers, que ce soit pour quelques heures, quelques jours ou un engagement à long terme."),
  # NEW (written by Claude, not from the original site)
+ ("La consultation est-elle payante ?","Non. La consultation est toujours gratuite : vous nous décrivez vos besoins et nous vous présentons des profils adaptés."),
  ("Intervenez-vous en dehors de Casablanca ?","Oui. Notre agence est basée à Casablanca, et nous plaçons du personnel de maison partout au Maroc, notamment à Rabat, Tanger et Agadir."),
 ]
 

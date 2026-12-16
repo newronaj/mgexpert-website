@@ -42,7 +42,7 @@ C = [
        ('cuisiniere',"Cuisine marocaine et internationale, pour les repas de tous les jours comme pour les dîners avec vos invités.")],
   faq=[("Faut-il venir à votre bureau de Casablanca pour recruter à Rabat ?","Non. La consultation gratuite se fait par téléphone ou sur WhatsApp, et nous organisons avec vous la rencontre avec les candidates."),
        ("Intervenez-vous à Salé, Témara et Harhoura ?","Oui. Nous plaçons du personnel de maison à Rabat et dans les villes voisines : Salé, Témara, Harhoura et Skhirat."),
-       ("Avez-vous des profils qui parlent anglais ?","Oui. Nous proposons des profils marocains, subsahariens et philippins. Indiquez-nous les langues souhaitées lors de la consultation, et nous sélectionnons les candidates en conséquence."),
+       ("Avez-vous des profils qui parlent anglais ?","Oui. Nous proposons des profils marocains, subsahariens et philippins. Indiquez-nous les langues souhaitées lors de la consultation gratuite, et nous sélectionnons les candidates en conséquence."),
        ("Une gouvernante peut-elle encadrer le reste du personnel ?","Oui. C'est l'un de ses rôles : elle organise le travail de la maison, supervise le personnel et veille au bon déroulement des repas et des réceptions.")]),
 
  dict(slug='tanger', name='Tanger', accent='#1878B8', accent50='#EAF3FA',
