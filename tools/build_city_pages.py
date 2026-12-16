@@ -64,16 +64,16 @@ C = [
  dict(slug='agadir', name='Agadir', accent='#A8560F', accent50='#FBF0E6',
   hero='hero-gardemalade.webp', alt="Garde-malade MG Expert Service accompagnant une dame âgée à Agadir",
   badge='Agadir & Souss',
-  desc="Personnel de maison à Agadir : garde-malade, femme de ménage, cuisinière, grand ménage de villa. Profils vérifiés, garantie 12 mois. Consultation gratuite.",
+  desc="Personnel de maison à Agadir : garde-malade, femme de ménage, cuisinière, nounou. Profils vérifiés, garantie 12 mois. Consultation gratuite.",
   lead="Villas, résidences et familles d'Agadir : nous trouvons votre personnel de maison qualifié et vérifié, du ménage à l'aide aux personnes âgées.",
   intro=["Agadir attire des familles, mais aussi de nombreux retraités, marocains et européens, qui choisissent la ville pour son climat. Beaucoup ont besoin d'une aide à domicile : une garde-malade pour un parent âgé, une cuisinière, ou une femme de ménage pour entretenir une villa.",
-         "Pour les résidences secondaires, nous proposons aussi un grand ménage avant votre arrivée ou après la saison. Comme partout au Maroc, chaque profil est vérifié, vous rencontrez la personne avant de vous engager, et la garantie de 12 mois s'applique."],
+         "Que vous viviez à Agadir depuis toujours ou que vous vous y installiez pour votre retraite, nous plaçons du personnel sur le long terme : à temps plein, à temps partiel ou logé. Comme partout au Maroc, chaque profil est vérifié, vous rencontrez la personne avant de vous engager, et la garantie de 12 mois s'applique."],
   areas=['Founty','Talborjt','Cité Suisse','Hay Mohammadi','Dakhla','Charaf','Sonaba','Tilila','Inezgane','Aourir','Tamraght','Taghazout'],
   top=[('garde-malade',"Pour un parent âgé ou un proche en convalescence : aide au quotidien, présence et sécurité, de jour comme de nuit."),
        ('femme-de-menage',"Entretien régulier des villas et des appartements, linge et repassage, à temps plein ou quelques jours par semaine."),
-       ('grand-menage',"Nettoyage en profondeur d'une résidence secondaire avant votre arrivée, après la saison ou après des travaux.")],
+       ('cuisiniere',"Les repas de la maison au quotidien : cuisine marocaine ou internationale, menus adaptés à vos goûts et à votre régime.")],
   faq=[("Proposez-vous une garde-malade pour une personne âgée à Agadir ?","Oui. Nos gardes-malades accompagnent les personnes âgées, en convalescence ou à mobilité réduite, de jour comme de nuit, selon vos besoins."),
-       ("Pouvez-vous préparer une résidence secondaire avant mon arrivée ?","Oui, avec notre service de grand ménage. Contactez-nous quelques jours à l'avance pour organiser l'intervention."),
+       ("Proposez-vous des remplacements de courte durée ?","Non. Nous plaçons du personnel sur le long terme, à temps plein, à temps partiel ou logé. Si la personne ne vous convient pas, la garantie de 12 mois vous permet de la remplacer."),
        ("Dans quels quartiers d'Agadir intervenez-vous ?","À Agadir et dans les environs : Founty, Talborjt, Cité Suisse, Hay Mohammadi, Sonaba, Inezgane, Aourir, Tamraght, Taghazout et ailleurs."),
        ("Le personnel peut-il être logé dans la villa ?","Oui. Nous proposons du personnel logé ou non logé. Précisez-le lors de la consultation gratuite.")]),
 ]
@@ -149,7 +149,7 @@ def page(c, top, foot):
           <a class="btn btn-primary" href="{esc(wa)}" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
           <a class="btn btn-ghost" href="/#consultation">Consultation gratuite</a>
         </div>
-        <ul class="sp-facts"><li><b>9</b>métiers</li><li><b>12 mois</b>de garantie</li><li><b>7j/7</b>service client</li></ul>
+        <ul class="sp-facts"><li><b>{len(S)}</b>métiers</li><li><b>12 mois</b>de garantie</li><li><b>7j/7</b>service client</li></ul>
       </div>
       <figure class="sp-hero-img"><img width="{hw}" height="{hh}" src="/images/{c['hero']}" alt="{esc(c['alt'])}"><span class="sp-cat">{esc(c['badge'])}</span></figure>
     </div>

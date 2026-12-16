@@ -44,16 +44,16 @@ S = [
   img='baby-sitter.webp', hero='baby-sitter.webp', wa='je recherche une baby-sitter.',
   alt='Baby-sitter MG Expert Service tenant un bébé dans ses bras',
   title='Baby-sitter à Casablanca et partout au Maroc | MG Expert Service',
-  desc="Baby-sitter qualifiée à Casablanca et partout au Maroc pour une soirée, un événement ou une urgence. Profils vérifiés et expérimentés, garantie 12 mois. Consultation gratuite.",
-  kicker='Service de Baby Sitting', tagline='Un accompagnement ponctuel pour la garde de vos enfants',
-  intro=["Vous avez besoin d'une <strong>solution de garde occasionnelle</strong> pour une soirée, un événement ou une urgence ? MG Expert Service met à votre disposition des <strong>babysitters qualifiées et expérimentées</strong> pour veiller sur vos enfants en toute sécurité.",
+  desc="Baby-sitter qualifiée à Casablanca et partout au Maroc pour garder vos enfants régulièrement : après l'école, en soirée ou le week-end. Profils vérifiés, garantie 12 mois.",
+  kicker='Service de Baby Sitting', tagline='Une garde régulière pour vos enfants, en votre absence',
+  intro=["Vous avez besoin d'une <strong>personne de confiance</strong> pour garder vos enfants régulièrement, après l'école, en soirée ou le week-end ? MG Expert Service met à votre disposition des <strong>babysitters qualifiées et expérimentées</strong> pour veiller sur vos enfants en toute sécurité.",
          "Nos babysitters, issues de profils <strong>marocains, subsahariens et philippins</strong>, sont sélectionnées pour leur sérieux et leur capacité à s'adapter aux besoins des familles."],
   incl=["Surveillance et accompagnement en l'absence des parents","Jeux, activités et occupations adaptées à l'enfant","Gestion des repas et du coucher en toute sérénité","Assistance aux devoirs si nécessaire","Sécurité et bien-être garantis"],
   integ="Rencontrez la babysitter sélectionnée et bénéficiez d'une période d'intégration. Si le profil ne correspond pas pleinement à vos attentes, nous vous offrons la possibilité de la remplacer.",
   h1='Baby-sitter à Casablanca <em>et partout au Maroc</em>',
-  why="Un dîner, un mariage, un rendez-vous imprévu : il faut parfois quelqu'un de confiance, rapidement. Plutôt que de chercher au dernier moment, faites appel à MG Expert Service. Nous vous présentons des baby-sitters dont les références ont été vérifiées, habituées aux enfants de tous âges. Une soirée, quelques heures en semaine ou des week-ends réguliers : dites-nous ce dont vous avez besoin et nous trouvons la bonne personne.",
-  faq=[("Puis-je réserver une baby-sitter pour une seule soirée ?","Oui. Nous proposons des services ponctuels (quelques heures, une soirée, un événement) comme réguliers."),
-       ("Quelle est la différence entre une baby-sitter et une nounou ?","La baby-sitter intervient de façon ponctuelle ou occasionnelle, en votre absence. La nounou accompagne votre enfant au quotidien, sur la durée.")]),
+  why="Sorties tardives du bureau, soirées régulières, week-ends de travail : beaucoup de parents ont besoin de quelqu'un de confiance, toujours la même personne, sur qui compter semaine après semaine. MG Expert Service vous présente des baby-sitters dont les références ont été vérifiées, habituées aux enfants de tous âges. Indiquez vos horaires lors de la consultation gratuite : nous trouvons la bonne personne, avec une garantie de 12 mois.",
+  faq=[("Puis-je avoir une baby-sitter seulement le soir ou le week-end ?","Oui. La baby-sitter peut travailler à temps partiel, à horaires fixes : après l'école, en soirée ou le week-end, chaque semaine."),
+       ("Quelle est la différence entre une baby-sitter et une nounou ?","La baby-sitter garde vos enfants à temps partiel, à horaires réguliers, en votre absence. La nounou s'occupe de votre enfant au quotidien, à temps plein, y compris de ses soins et de son éveil.")]),
  dict(slug='cuisiniere', name='Cuisinier(ère)', short='Cuisinier(ère)', cat='Maison',
   img='cuisiniere.webp', hero='hero-cuisiniere.webp', wa='je recherche un cuisinier ou une cuisinière.',
   alt='Cuisinière MG Expert Service préparant un repas dans une cuisine marocaine',
@@ -110,20 +110,6 @@ S = [
   why="Une gouvernante à domicile est bien plus qu'une aide ménagère : c'est une véritable gestionnaire du foyer qui veille à son bon fonctionnement et au bien-être de toute la famille. Pour les grandes maisons et les villas avec plusieurs employés, elle coordonne l'équipe, anticipe les besoins et vous libère de l'organisation au quotidien.",
   faq=[("Quelle différence entre une gouvernante et une femme de ménage ?","La femme de ménage se charge de l'entretien. La gouvernante gère l'ensemble du foyer : organisation, repas, linge, courses, accueil des invités et, si besoin, supervision des autres employés."),
        ("La gouvernante peut-elle encadrer d'autres employés de maison ?","Oui. La supervision et la coordination des employés de maison font partie de ses missions.")]),
- dict(slug='grand-menage', name='Grand ménage', short='Grand ménage', cat='Maison',
-  img='grand-menage.webp', hero='grand-menage.webp', wa='je souhaite un grand ménage.',
-  alt='Grand ménage à domicile par une intervenante MG Expert Service',
-  title='Grand ménage à Casablanca et partout au Maroc | MG Expert',
-  desc="Grand ménage à Casablanca et partout au Maroc : nettoyage en profondeur après déménagement, travaux ou pour remettre la maison à neuf. Équipe expérimentée, devis personnalisé.",
-  kicker='Service de Grand Ménage', tagline='Un nettoyage en profondeur pour votre espace',
-  intro=["Chez MG Expert Service, nous vous offrons un service de <strong>grand ménage professionnel</strong> pour redonner éclat et propreté à votre espace. Que ce soit après un déménagement, une rénovation ou simplement pour un nettoyage en profondeur, notre équipe qualifiée prend en charge chaque détail avec soin et efficacité.",
-         "Nous mettons à votre disposition des <strong>professionnels expérimentés et de confiance</strong>, sélectionnés selon des critères exigeants. Nos équipes sont composées de profils <strong>marocains, subsahariens et asiatiques (Philippines)</strong>, vous garantissant un service diversifié et adapté à vos besoins."],
-  incl=["Nettoyage en profondeur des sols et surfaces","Dépoussiérage et désinfection des meubles et équipements","Nettoyage des vitres et encadrements","Entretien des tapis et moquettes","Désinfection et assainissement des sanitaires et cuisines","Élimination des traces de travaux ou déménagements"],
-  integ="Faites confiance à MG Expert Service pour un intérieur sain, propre et agréable. Contactez-nous dès maintenant pour un devis personnalisé !",
-  h1='Grand ménage à Casablanca <em>et partout au Maroc</em>',
-  why="Avant d'emménager, après des travaux ou au changement de saison, un simple ménage ne suffit pas. Le grand ménage s'attaque à tout ce qu'on remet à plus tard : vitres et encadrements, tapis, sanitaires, cuisine, traces de plâtre et de peinture. Décrivez-nous votre logement (surface, nombre de pièces, état) et nous vous proposons une intervention adaptée, avec un devis personnalisé.",
-  faq=[("Intervenez-vous après des travaux ?","Oui. L'élimination des traces de travaux ou de déménagement fait partie du grand ménage."),
-       ("Comment obtenir un devis ?","Contactez-nous par WhatsApp ou via la consultation gratuite en précisant la surface, le nombre de pièces et l'état du logement : nous vous envoyons un devis personnalisé.")]),
  dict(slug='chauffeur', name='Chauffeur', short='Chauffeur', cat='Assistance',
   img='chauffeur.webp', hero='chauffeur.webp', wa='je recherche un chauffeur.',
   alt="Chauffeuse MG Expert Service ouvrant la portière d'une voiture devant une villa",
@@ -141,14 +127,14 @@ S = [
 ]
 
 # Old WordPress addresses that should forward to the new pages
-OLD = {'concierge':'baby-sitter','coursier':'grand-menage','agent-de-securite':'chauffeur',
+OLD = {'concierge':'baby-sitter','coursier':'femme-de-menage','grand-menage':'femme-de-menage','agent-de-securite':'chauffeur',
        'noubone':'nounou-bonne','servcie-gouvernante':'gouvernante'}
 
 CITIES = ['Casablanca','Rabat','Tanger','Agadir']
 
-GENERAL_FAQ = [  # ORIGINAL (services page)
+GENERAL_FAQ = [  # ORIGINAL (services page); the "missions ponctuelles" answer was changed 2026-12-16: long-term placements only
  ("Quels sont les critères de sélection du personnel ?","Nous appliquons un processus de recrutement strict qui inclut la vérification des références, des entretiens approfondis et des tests de compétences selon le poste. Nous nous assurons que chaque candidat possède l'expérience, le savoir-faire et les qualités humaines nécessaires pour offrir un service fiable et professionnel."),
- ("Puis-je recruter du personnel pour une mission ponctuelle ?","Bien sûr ! Nous proposons à la fois des services ponctuels et réguliers, que ce soit pour quelques heures, quelques jours ou un engagement à long terme."),
+ ("Proposez-vous des missions ponctuelles ?","Non. Nous plaçons du personnel de maison sur le long terme : à temps plein, à temps partiel ou logé, avec une garantie de remplacement de 12 mois."),
  # NEW (written by Claude, not from the original site)
  ("La consultation est-elle payante ?","Non. La consultation est toujours gratuite : vous nous décrivez vos besoins et nous vous présentons des profils adaptés."),
  ("Intervenez-vous en dehors de Casablanca ?","Oui. Notre agence est basée à Casablanca, et nous plaçons du personnel de maison partout au Maroc, notamment à Rabat, Tanger et Agadir."),
@@ -297,7 +283,7 @@ def page(sv, top, foot):
 
   <section class="oth-sec">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow">Nos autres services</span><h2>Neuf métiers, un seul interlocuteur</h2></div>
+      <div class="sec-head"><span class="eyebrow">Nos autres services</span><h2>Huit métiers, un seul interlocuteur</h2></div>
       <div class="oth">{others}</div>
       <p class="oth-all"><a class="link-arrow" href="/services.html">Voir tous nos services →</a></p>
     </div>

@@ -34,6 +34,7 @@
   .sv-count{display:flex;gap:28px;color:var(--muted);font-size:.9rem}
   .sv-count b{display:block;font-family:Fraunces,serif;font-size:2rem;color:var(--ink);line-height:1.1}
   .mosaic{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .mosaic .m-tile:first-child{grid-column:span 2;aspect-ratio:2/1}
   .m-tile{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:1/1;display:block;animation:pop .6s both;animation-delay:var(--d)}
   .m-tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
   .m-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(20,24,48,.78));transition:background .3s}
@@ -123,7 +124,7 @@
   @media (max-width:640px){.m-tile{border-radius:50% 50% 10px 10px / 30% 30% 10px 10px}.svc-img{border-radius:200px 200px 20px 20px / 110px 110px 20px 20px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.mgexpert.ma/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.mgexpert.ma/services.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Services de MG Expert Service au Maroc", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Femme de ménage", "url": "https://www.mgexpert.ma/service/femme-de-menage/"}, {"@type": "ListItem", "position": 2, "name": "Nounou", "url": "https://www.mgexpert.ma/service/nounou/"}, {"@type": "ListItem", "position": 3, "name": "Baby-sitter", "url": "https://www.mgexpert.ma/service/baby-sitter/"}, {"@type": "ListItem", "position": 4, "name": "Cuisinier(ère)", "url": "https://www.mgexpert.ma/service/cuisiniere/"}, {"@type": "ListItem", "position": 5, "name": "Garde-malade", "url": "https://www.mgexpert.ma/service/garde-malade/"}, {"@type": "ListItem", "position": 6, "name": "Nounou-bonne", "url": "https://www.mgexpert.ma/service/nounou-bonne/"}, {"@type": "ListItem", "position": 7, "name": "Gouvernante", "url": "https://www.mgexpert.ma/service/gouvernante/"}, {"@type": "ListItem", "position": 8, "name": "Grand ménage", "url": "https://www.mgexpert.ma/service/grand-menage/"}, {"@type": "ListItem", "position": 9, "name": "Chauffeur", "url": "https://www.mgexpert.ma/service/chauffeur/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Services de MG Expert Service au Maroc", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Femme de ménage", "url": "https://www.mgexpert.ma/service/femme-de-menage/"}, {"@type": "ListItem", "position": 2, "name": "Nounou", "url": "https://www.mgexpert.ma/service/nounou/"}, {"@type": "ListItem", "position": 3, "name": "Baby-sitter", "url": "https://www.mgexpert.ma/service/baby-sitter/"}, {"@type": "ListItem", "position": 4, "name": "Cuisinier(ère)", "url": "https://www.mgexpert.ma/service/cuisiniere/"}, {"@type": "ListItem", "position": 5, "name": "Garde-malade", "url": "https://www.mgexpert.ma/service/garde-malade/"}, {"@type": "ListItem", "position": 6, "name": "Nounou-bonne", "url": "https://www.mgexpert.ma/service/nounou-bonne/"}, {"@type": "ListItem", "position": 7, "name": "Gouvernante", "url": "https://www.mgexpert.ma/service/gouvernante/"}, {"@type": "ListItem", "position": 8, "name": "Chauffeur", "url": "https://www.mgexpert.ma/service/chauffeur/"}]}</script>
 </head>
 <body>
 
@@ -169,20 +170,20 @@
         <h1><span class="eyebrow">Nos services de personnel de maison partout au Maroc</span>Une solution <span style="white-space:nowrap">sur-mesure</span> pour <em>votre tranquillité</em></h1>
         <p class="lead">Chez MG Expert Service, nous facilitons votre quotidien en mettant à votre disposition du personnel de maison qualifié, fiable et expérimenté. Entretien du domicile, garde des enfants, repas ou chauffeur privé : nous sélectionnons les meilleurs profils pour répondre à vos exigences.</p>
         <div class="sv-count">
-          <div><b>9</b>services</div>
+          <div><b>8</b>services</div>
           <div><b>24h</b>pour un profil</div>
           <div><b>12 mois</b>de garantie</div>
         </div>
       </div>
-      <div class="mosaic"><a href="#femme-de-menage" class="m-tile" style="--d:0ms"><img width="900" height="900" src="images/femme-de-menage.webp" alt="Femme de ménage MG Expert Service nettoyant une table dans un salon marocain"><span>Femme de ménage</span></a><a href="#nounou" class="m-tile" style="--d:60ms"><img width="900" height="900" src="images/nounou.webp" alt="Nounou MG Expert Service lisant un livre avec un jeune enfant"><span>Nounou</span></a><a href="#baby-sitter" class="m-tile" style="--d:120ms"><img width="900" height="900" src="images/baby-sitter.webp" alt="Baby-sitter MG Expert Service tenant un bébé dans ses bras"><span>Baby-sitter</span></a><a href="#cuisiniere" class="m-tile" style="--d:180ms"><img width="900" height="900" src="images/cuisiniere.webp" alt="Cuisinière MG Expert Service préparant des légumes dans une cuisine marocaine"><span>Cuisinier(ère)</span></a><a href="#garde-malade" class="m-tile" style="--d:240ms"><img width="900" height="900" src="images/garde-malade.webp" alt="Garde-malade MG Expert Service aidant un homme âgé à prendre ses médicaments"><span>Garde-malade</span></a><a href="#nounou-bonne" class="m-tile" style="--d:300ms"><img width="900" height="900" src="images/nounou-bonne.webp" alt="Nounou-bonne MG Expert Service à domicile"><span>Nounou-bonne</span></a><a href="#gouvernante" class="m-tile" style="--d:360ms"><img width="900" height="900" src="images/gouvernante.webp" alt="Gouvernante MG Expert Service dans une maison marocaine"><span>Gouvernante</span></a><a href="#grand-menage" class="m-tile" style="--d:420ms"><img width="900" height="900" src="images/grand-menage.webp" alt="Grand ménage à domicile par une intervenante MG Expert Service"><span>Grand ménage</span></a><a href="#chauffeur" class="m-tile" style="--d:480ms"><img width="900" height="900" src="images/chauffeur.webp" alt="Chauffeuse MG Expert Service ouvrant la portière d'une voiture devant une villa"><span>Chauffeur</span></a></div>
+      <div class="mosaic"><a href="#femme-de-menage" class="m-tile" style="--d:0ms"><img width="900" height="900" src="images/femme-de-menage.webp" alt="Femme de ménage MG Expert Service nettoyant une table dans un salon marocain"><span>Femme de ménage</span></a><a href="#nounou" class="m-tile" style="--d:60ms"><img width="900" height="900" src="images/nounou.webp" alt="Nounou MG Expert Service lisant un livre avec un jeune enfant"><span>Nounou</span></a><a href="#baby-sitter" class="m-tile" style="--d:120ms"><img width="900" height="900" src="images/baby-sitter.webp" alt="Baby-sitter MG Expert Service tenant un bébé dans ses bras"><span>Baby-sitter</span></a><a href="#cuisiniere" class="m-tile" style="--d:180ms"><img width="900" height="900" src="images/cuisiniere.webp" alt="Cuisinière MG Expert Service préparant des légumes dans une cuisine marocaine"><span>Cuisinier(ère)</span></a><a href="#garde-malade" class="m-tile" style="--d:240ms"><img width="900" height="900" src="images/garde-malade.webp" alt="Garde-malade MG Expert Service aidant un homme âgé à prendre ses médicaments"><span>Garde-malade</span></a><a href="#nounou-bonne" class="m-tile" style="--d:300ms"><img width="900" height="900" src="images/nounou-bonne.webp" alt="Nounou-bonne MG Expert Service à domicile"><span>Nounou-bonne</span></a><a href="#gouvernante" class="m-tile" style="--d:360ms"><img width="900" height="900" src="images/gouvernante.webp" alt="Gouvernante MG Expert Service dans une maison marocaine"><span>Gouvernante</span></a><a href="#chauffeur" class="m-tile" style="--d:480ms"><img width="900" height="900" src="images/chauffeur.webp" alt="Chauffeuse MG Expert Service ouvrant la portière d'une voiture devant une villa"><span>Chauffeur</span></a></div>
     </div>
   </section>
 
   <div class="filters">
     <div class="wrap">
       <span class="lbl">Filtrer :</span>
-      <button class="chip on" data-f="all">Tous<i>9</i></button>
-      <button class="chip" data-f="maison">Maison<i>4</i></button>
+      <button class="chip on" data-f="all">Tous<i>8</i></button>
+      <button class="chip" data-f="maison">Maison<i>3</i></button>
       <button class="chip" data-f="enfants">Enfants<i>3</i></button>
       <button class="chip" data-f="assistance">Assistance<i>2</i></button>
     </div>
@@ -282,21 +283,8 @@
           </div>
         </div>
       </article>
-      <article class="svc-row" id="grand-menage" data-cat="maison">
-        <div class="svc-img"><img width="900" height="900" loading="lazy" src="images/grand-menage.webp" alt="Grand ménage"><span class="svc-num">08</span></div>
-        <div class="svc-txt">
-          <span class="svc-cat">Maison</span>
-          <h2>Grand ménage</h2>
-          <p>Un nettoyage en profondeur de votre domicile, réalisé par une équipe expérimentée : avant ou après un déménagement, après des travaux, ou simplement pour remettre toute la maison à neuf.</p>
-          <ul class="svc-tags"><li>Nettoyage en profondeur</li><li>Après travaux</li><li>Déménagement</li></ul>
-          <div class="svc-actions">
-            <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=212665378868&text=Bonjour%20MG%20Expert%20Service%2C%20je%20souhaite%20un%20grand%20m%C3%A9nage." target="_blank" rel="noopener">Demander ce profil</a>
-            <a class="link-arrow" href="service/grand-menage/">En savoir plus →</a>
-          </div>
-        </div>
-      </article>
       <article class="svc-row" id="chauffeur" data-cat="assistance">
-        <div class="svc-img"><img width="900" height="900" loading="lazy" src="images/chauffeur.webp" alt="Chauffeur"><span class="svc-num">09</span></div>
+        <div class="svc-img"><img width="900" height="900" loading="lazy" src="images/chauffeur.webp" alt="Chauffeur"><span class="svc-num">08</span></div>
         <div class="svc-txt">
           <span class="svc-cat">Assistance</span>
           <h2>Chauffeur</h2>
@@ -314,14 +302,14 @@
   <section class="formats">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Ponctuel ou régulier</span>
+        <span class="eyebrow">Sur le long terme</span>
         <h2>Le rythme qui vous convient</h2>
-        <p>Nous proposons à la fois des services ponctuels et réguliers.</p>
+        <p>Nous plaçons du personnel de maison sur le long terme, au rythme de votre foyer.</p>
       </div>
       <div class="fmt-grid">
-        <div class="fmt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Quelques heures</h3><p>Un coup de main ponctuel, une soirée, un événement.</p></div>
-        <div class="fmt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><h3>Quelques jours</h3><p>Une absence, un déménagement, une période chargée.</p></div>
-        <div class="fmt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg><h3>Long terme</h3><p>Un engagement régulier, avec une garantie de remplacement jusqu'à 12 mois.</p></div>
+        <div class="fmt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Temps plein</h3><p>Une présence chaque jour de la semaine, pour accompagner votre foyer au quotidien.</p></div>
+        <div class="fmt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><h3>Temps partiel</h3><p>Quelques jours par semaine ou à horaires fixes, selon votre organisation.</p></div>
+        <div class="fmt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg><h3>Logé(e)</h3><p>Une personne qui vit chez vous, avec une garantie de remplacement jusqu'à 12 mois.</p></div>
       </div>
     </div>
   </section>
@@ -335,7 +323,7 @@
       <div class="qgrid">
         <div class="qcard"><div class="q"><span>1</span><h3>Quels sont les critères de sélection du personnel ?</h3></div><p>Nous appliquons un processus de recrutement strict qui inclut la vérification des références, des entretiens approfondis et des tests de compétences selon le poste. Nous nous assurons que chaque candidat possède l'expérience, le savoir-faire et les qualités humaines nécessaires pour offrir un service fiable et professionnel.</p></div>
         <div class="qcard"><div class="q"><span>2</span><h3>Puis-je choisir le profil du personnel qui me sera proposé ?</h3></div><p>Oui ! Après avoir défini vos besoins, nous vous présentons plusieurs profils soigneusement sélectionnés. Vous avez la possibilité d'échanger avec eux avant de faire votre choix final.</p></div>
-        <div class="qcard"><div class="q"><span>3</span><h3>Puis-je recruter du personnel pour une mission ponctuelle ?</h3></div><p>Bien sûr ! Nous proposons à la fois des services ponctuels et réguliers, que ce soit pour quelques heures, quelques jours ou un engagement à long terme.</p></div>
+        <div class="qcard"><div class="q"><span>3</span><h3>Proposez-vous des missions ponctuelles ?</h3></div><p>Non. Nous plaçons du personnel de maison sur le long terme : à temps plein, à temps partiel ou logé, avec une garantie de remplacement de 12 mois.</p></div>
       </div>
     </div>
   </section>
@@ -396,7 +384,6 @@
           <li><a href="service/garde-malade/">Garde-malade</a></li>
           <li><a href="service/nounou-bonne/">Nounou-bonne</a></li>
           <li><a href="service/gouvernante/">Gouvernante</a></li>
-          <li><a href="service/grand-menage/">Grand ménage</a></li>
           <li><a href="service/chauffeur/">Chauffeur</a></li>
         </ul>
       </div>
