@@ -1,0 +1,18 @@
+/* Arabic pages (/ar/): right-to-left adjustments on top of style.css and service.css */
+html[dir="rtl"] body{direction:rtl}
+html[dir="rtl"] .sp-intro p:first-child::first-letter{float:none;font-size:inherit;line-height:inherit;margin:0;color:inherit;font-family:inherit}
+html[dir="rtl"] .sp-hero .lead,html[dir="rtl"] .gband p,html[dir="rtl"] .tl h3,html[dir="rtl"] .qcard h3,html[dir="rtl"] .eyebrow{font-family:"Noto Sans Arabic",Inter,system-ui,sans-serif;font-style:normal;letter-spacing:0}
+html[dir="rtl"] .eyebrow{text-transform:none}
+html[dir="rtl"] .sp-hero h1,html[dir="rtl"] .sec-head h2,html[dir="rtl"] .sp-why h2{line-height:1.35}
+html[dir="rtl"] .sp-hero .mz-ring{right:auto;left:-140px}
+html[dir="rtl"] .sp-facts b{font-family:"Noto Kufi Arabic",Fraunces,serif;font-size:1.45rem}
+html[dir="rtl"] .btn svg,html[dir="rtl"] .ft-btn svg,html[dir="rtl"] .gband .btn svg{margin-right:0;margin-left:8px}
+html[dir="rtl"] .ft-ig{direction:rtl}
+html[dir="rtl"] bdi{unicode-bidi:isolate}
+html[dir="rtl"] .ft-hours li b{direction:ltr;unicode-bidi:isolate}
+.ar-contact-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:26px 0 28px;max-width:820px}
+.ar-contact-list li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;color:var(--ink-2)}
+.ar-contact-list b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
+.ar-contact-list a{color:var(--pink-600);font-weight:600}
+.ar-home .oth-sec{padding-top:0}
+@media (max-width:640px){.ar-contact-list{grid-template-columns:1fr}}

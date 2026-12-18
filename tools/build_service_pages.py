@@ -150,7 +150,7 @@ def chrome(src):
     """Header + footer copied from services.html, made root-relative."""
     s = open(src, encoding='utf-8').read()
     top = s[s.index('<div class="topbar">'):s.index('<main>')]
-    foot = s[s.index('<footer>'):s.index('<script>\n  // Category filter')]
+    foot = s[s.index('<footer>'):s.index('</footer>')+len('</footer>')] + '\n\n'
     def root(x):
         for a,b in [('href="./"','href="/"'),('href="./#','href="/#'),('src="images/','src="/images/'),
                     ('href="a-propos.html"','href="/a-propos.html"'),('href="services.html','href="/services.html'),
@@ -194,6 +194,9 @@ def page(sv, top, foot):
 <title>{esc(sv['title'])}</title>
 <meta name="description" content="{esc(sv['desc'])}">
 <link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="fr" href="{url}">
+<link rel="alternate" hreflang="ar" href="{SITE}/ar/service/{sv['slug']}/">
+<link rel="alternate" hreflang="x-default" href="{url}">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
@@ -290,7 +293,7 @@ def page(sv, top, foot):
   </section>
 </main>
 
-{foot}<a class="wa-float" href="https://api.whatsapp.com/send?phone={WA}" target="_blank" rel="noopener" aria-label="WhatsApp">
+{foot.replace('<a href="/ar/" lang="ar">', '<a href="/ar/service/'+sv['slug']+'/" lang="ar">')}<a class="wa-float" href="https://api.whatsapp.com/send?phone={WA}" target="_blank" rel="noopener" aria-label="WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
 </a>
 

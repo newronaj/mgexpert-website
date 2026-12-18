@@ -1,9 +1,17 @@
 // Language switch: French (original) plus English, Spanish and Arabic.
-// The translations are produced by Google Translate, loaded only when a
-// visitor picks a language (the choice is kept in the "googtrans" cookie).
+// Pages that have a real Arabic version (home, service pages) point to it with
+// <link rel="alternate" hreflang="ar">: the ع button opens that page. Elsewhere,
+// and for English and Spanish, Google Translate translates the French page; it is
+// loaded only when a visitor picks a language (kept in the "googtrans" cookie).
 (function(){
   var LANGS = ['en', 'es', 'ar'];
+  var isAr = document.documentElement.lang === 'ar';
+  function alt(l){
+    var a = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    return a ? a.getAttribute('href').replace(/^https?:\/\/[^\/]+/, '') : null;
+  }
   function current(){
+    if (isAr) return 'ar';
     var m = document.cookie.match(/googtrans=\/fr\/([a-z]{2})/);
     return m && LANGS.indexOf(m[1]) > -1 ? m[1] : 'fr';
   }
@@ -42,10 +50,14 @@
     var b = e.target.closest('.lang button'); if (!b) return;
     var want = b.dataset.l, now = current();
     if (want === now) return;
+    if (want === 'ar' && !isAr && alt('ar')){ setCookie(null); location.href = alt('ar'); return; }
     setCookie(want === 'fr' ? null : '/fr/' + want);
+    if (isAr){ location.href = alt('fr') || '/'; return; }
     location.reload();
   });
+  // A visitor who picked Arabic earlier reaches a page that has a real Arabic version
+  if (!isAr && current() === 'ar' && alt('ar')){ setCookie(null); location.replace(alt('ar')); return; }
   mark();
   var l = current();
-  if (l !== 'fr') load(l);
+  if (!isAr && l !== 'fr') load(l);
 })();

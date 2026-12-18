@@ -244,6 +244,8 @@
   .ft-hours li.today{background:rgba(232,85,154,.14);color:#fff}
   .ft-hours li.today b{color:#fff}
   .ft-contact{margin-top:26px}
+  .ft-ig{display:inline-flex;align-items:center;gap:7px}
+  .ft-ig svg{width:17px;height:17px;flex:none}
   .ft-bottom{display:flex;justify-content:space-between;align-items:center;padding:22px 0 28px;border-top:1px solid rgba(255,255,255,.08);font-size:.84rem;flex-wrap:wrap;gap:10px}
   .ft-up{display:inline-flex;align-items:center;gap:8px;color:#fff}
   .ft-up span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.25);transition:background .2s,border-color .2s}
